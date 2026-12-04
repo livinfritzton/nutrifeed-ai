@@ -1,0 +1,3 @@
+﻿import {useApp} from '../../src/ui';import {Tabs} from 'expo-router';import {Ionicons} from '@expo/vector-icons';export default function Layout(){const a=useApp();return <Tabs screenOptions={{headerShown:false,tabBarActiveTintColor:'#14532D'}}>{([['index','Home','home'],['scan','Scan','camera'],['formulate','Formulate','calculator'],['advisory','Advisory','chatbubble']] as const).map(([name,title,icon])=><Tabs.Screen key={name} name={name} options={{title:a.t(title),tabBarIcon:({color,size})=><Ionicons name={icon} color={typeof color === "string" ? color : "#14532D"} size={size}/>}}/>)}</Tabs>}
+
+

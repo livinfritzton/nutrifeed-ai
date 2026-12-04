@@ -125,3 +125,17 @@ from app.services.advisory import (
 def explain_formulation(request: AdvisoryRequest):
     return generate_advisory(request)
 
+
+from fastapi.middleware.cors import CORSMiddleware
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:8081",
+        "http://127.0.0.1:8081",
+        "http://172.21.166.132:8081",
+    ],
+    allow_credentials=False,
+    allow_methods=["GET", "POST", "OPTIONS"],
+    allow_headers=["Content-Type"],
+)
