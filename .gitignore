@@ -5,3 +5,6 @@ node_modules/
 .expo/
 dist/
 build/
+
+.pytest_cache/
+*.pyc
