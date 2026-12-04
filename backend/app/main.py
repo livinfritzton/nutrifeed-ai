@@ -99,3 +99,29 @@ def ingredient_details(ingredient_id: str):
 
     return item
 
+
+from app.engines.quality import (
+    QualityObservation,
+    QualityResult,
+    assess_quality
+)
+
+@app.post("/quality/assess", response_model=QualityResult, tags=["Quality"])
+def quality_assessment(observation: QualityObservation):
+    return assess_quality(observation)
+
+
+from app.schemas import AdvisoryRequest
+from app.services.advisory import (
+    AdvisoryResponse,
+    generate_advisory
+)
+
+@app.post(
+    "/explain",
+    response_model=AdvisoryResponse,
+    tags=["Advisory"]
+)
+def explain_formulation(request: AdvisoryRequest):
+    return generate_advisory(request)
+
