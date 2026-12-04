@@ -1,0 +1,593 @@
+{
+  "version": "0.2.0",
+  "as_of": "2026-12-04",
+  "purpose": "Visual cues for identifying feeds and visible quality problems from a phone photo. The camera suggests; the farmer confirms.",
+  "limits": [
+    "A photo cannot measure protein, energy, moisture or toxins such as aflatoxin or nitrate",
+    "Similar-looking feeds (e.g. wheat vs barley straw, mustard vs taramira cake) must be confirmed by the farmer"
+  ],
+  "photo_instructions": {
+    "grain_cake_powder": [
+      "Spread one handful in a single layer on plain white paper",
+      "Place a Rs 5 coin beside it for scale",
+      "Daylight, no flash, phone held straight above, sample filling most of the frame",
+      "Take a second close-up of anything that looks wrong"
+    ],
+    "roughage_leaves": [
+      "Photograph a fist-sized bundle on a plain surface",
+      "Take a close-up of leaves and a broken stem end",
+      "For a stack, also photograph the inside of the stack where mould hides"
+    ]
+  },
+  "confidence_rules": {
+    "auto_suggest_if": ">= 0.75",
+    "ask_to_pick_from_top_3_if": "0.4 - 0.75",
+    "manual_pick_if": "< 0.4 or not a feed"
+  },
+  "issue_actions": {
+    "exclude": "remove from ration until reviewed",
+    "review": "warn and ask the farmer to check",
+    "info": "show as a note"
+  },
+  "issue_catalogue": {
+    "grain": [
+      {
+        "type": "mould",
+        "looks_like": "White, grey, green, blue or black fuzzy growth or patches on grains",
+        "action": "exclude"
+      },
+      {
+        "type": "discolouration",
+        "looks_like": "Grains much darker, blackened or bleached compared with the rest",
+        "action": "review"
+      },
+      {
+        "type": "ergot_suspect",
+        "looks_like": "Bajra only: dark brown/black, irregular bodies larger than normal grains (or pinkish sticky drops on ear heads)",
+        "action": "exclude"
+      },
+      {
+        "type": "insect_damage",
+        "looks_like": "Small round holes in grains, powder or webbing, live insects",
+        "action": "review"
+      },
+      {
+        "type": "broken_grain",
+        "looks_like": "Many broken or split grains",
+        "action": "info"
+      },
+      {
+        "type": "damp_clumping",
+        "looks_like": "Grains stuck together in lumps, dark wet patches",
+        "action": "exclude"
+      },
+      {
+        "type": "foreign_matter",
+        "looks_like": "Stones, soil clods, plastic, husk or straw mixed in",
+        "action": "review"
+      }
+    ],
+    "cake_or_meal": [
+      {
+        "type": "mould",
+        "looks_like": "Fuzzy growth, greenish or black patches, white web inside lumps",
+        "action": "exclude"
+      },
+      {
+        "type": "damp_clumping",
+        "looks_like": "Lumps that are soft, dark or sticky",
+        "action": "exclude"
+      },
+      {
+        "type": "discolouration",
+        "looks_like": "Patches much darker than the rest",
+        "action": "review"
+      },
+      {
+        "type": "foreign_matter",
+        "looks_like": "Sand, stones, plastic, threads",
+        "action": "review"
+      }
+    ],
+    "dry_roughage": [
+      {
+        "type": "mould",
+        "looks_like": "White, grey or black dusty or fuzzy patches, especially deep in the stack",
+        "action": "exclude"
+      },
+      {
+        "type": "weathered",
+        "looks_like": "Bleached grey colour, blackened leaves, signs of rain damage",
+        "action": "review"
+      },
+      {
+        "type": "foreign_matter",
+        "looks_like": "Plastic, wire, polythene, rope, soil",
+        "action": "review"
+      },
+      {
+        "type": "damp_clumping",
+        "looks_like": "Matted wet layers, dark compressed patches",
+        "action": "exclude"
+      }
+    ],
+    "tree_leaves": [
+      {
+        "type": "mould",
+        "looks_like": "Fuzzy patches or black dusty leaves",
+        "action": "exclude"
+      },
+      {
+        "type": "foreign_matter",
+        "looks_like": "Plastic, soil",
+        "action": "review"
+      }
+    ],
+    "green_fodder": [
+      {
+        "type": "wilting_rot",
+        "looks_like": "Slimy, rotting or yellow-black patches",
+        "action": "review"
+      },
+      {
+        "type": "young_sorghum_risk",
+        "looks_like": "Jowar only: very young, short or drought-stunted green plants (HCN risk)",
+        "action": "exclude"
+      }
+    ],
+    "powder_supplement": [
+      {
+        "type": "damp_clumping",
+        "looks_like": "Hard lumps in mineral mixture or salt",
+        "action": "info"
+      }
+    ]
+  },
+  "feeds": [
+    {
+      "id": "bajra_grain",
+      "form": "grain",
+      "appearance": "Small, hard, tear-drop or oval seeds; one end slightly pointed",
+      "size_shape": "3-4 mm, smaller than jowar",
+      "colour": "Slate grey to greenish-grey; some varieties yellowish or light brown",
+      "texture_smell": "Hard, slightly glossy; no smell",
+      "confused_with": [
+        "jowar_grain",
+        "moth_grain"
+      ],
+      "how_to_tell_apart": "Bajra is smaller and tear-drop shaped and grey; jowar is round, larger and white/cream/red"
+    },
+    {
+      "id": "jowar_grain",
+      "form": "grain",
+      "appearance": "Round, plump seeds",
+      "size_shape": "4-5 mm, almost spherical",
+      "colour": "White, cream, yellow or reddish-brown",
+      "texture_smell": "Smooth, hard",
+      "confused_with": [
+        "bajra_grain",
+        "maize_grain"
+      ],
+      "how_to_tell_apart": "Round and larger than bajra; much smaller and rounder than maize"
+    },
+    {
+      "id": "barley_grain",
+      "form": "grain",
+      "appearance": "Long, spindle-shaped grains, usually with husk attached and pointed ends",
+      "size_shape": "8-10 mm long",
+      "colour": "Straw-yellow to light tan",
+      "texture_smell": "Ridged husk, rough",
+      "confused_with": [
+        "wheat_bran"
+      ],
+      "how_to_tell_apart": "Whole pointed grains with husk; wheat bran is thin flakes"
+    },
+    {
+      "id": "maize_grain",
+      "form": "grain",
+      "appearance": "Large, flat, tooth-shaped kernels",
+      "size_shape": "8-12 mm",
+      "colour": "Yellow to orange (sometimes white)",
+      "texture_smell": "Smooth, hard",
+      "confused_with": [
+        "jowar_grain"
+      ],
+      "how_to_tell_apart": "Much larger and flat; yellow-orange"
+    },
+    {
+      "id": "moth_grain",
+      "form": "grain",
+      "appearance": "Small oblong beans, slightly cylindrical, with a small white scar (hilum)",
+      "size_shape": "4-5 mm long",
+      "colour": "Light brown, tan or golden; sometimes mottled",
+      "texture_smell": "Smooth, matte",
+      "confused_with": [
+        "bajra_grain"
+      ],
+      "how_to_tell_apart": "Bean-shaped with hilum and brown colour; moong (not in dataset) is green"
+    },
+    {
+      "id": "wheat_bran",
+      "form": "cake_or_meal",
+      "appearance": "Thin, curved flakes",
+      "size_shape": "2-5 mm flakes, very light",
+      "colour": "Light to reddish brown",
+      "texture_smell": "Papery, dusty, fluffy",
+      "confused_with": [
+        "guar_churi",
+        "pulse_chuni"
+      ],
+      "how_to_tell_apart": "Thin papery flakes; guar churi is coarser, more yellow, with seed-coat bits"
+    },
+    {
+      "id": "pulse_chuni",
+      "form": "cake_or_meal",
+      "appearance": "Mix of seed-coat husk, broken dal pieces and powder",
+      "size_shape": "Irregular fragments",
+      "colour": "Mixed: yellow/green dal bits with brown/green husk",
+      "texture_smell": "Dusty, mixed texture",
+      "confused_with": [
+        "wheat_bran",
+        "guar_churi"
+      ],
+      "how_to_tell_apart": "Visible broken dal pieces of different colours"
+    },
+    {
+      "id": "mustard_cake",
+      "form": "cake_or_meal",
+      "appearance": "Flat slabs or broken crumbly pieces",
+      "size_shape": "Chunks or crumbs",
+      "colour": "Dark brown to reddish-brown, sometimes with tiny dark seed-coat specks",
+      "texture_smell": "Oily feel; sharp, pungent mustard smell",
+      "confused_with": [
+        "cottonseed_cake",
+        "groundnut_cake",
+        "taramira_cake"
+      ],
+      "how_to_tell_apart": "Pungent smell; fine dark specks; no fibres"
+    },
+    {
+      "id": "taramira_cake",
+      "form": "cake_or_meal",
+      "appearance": "Crumbly cake pieces",
+      "size_shape": "Chunks or crumbs",
+      "colour": "Brown to greenish-brown",
+      "texture_smell": "Strong pungent smell",
+      "confused_with": [
+        "mustard_cake"
+      ],
+      "how_to_tell_apart": "Hard to tell from mustard cake by eye: ask the farmer"
+    },
+    {
+      "id": "cottonseed_cake",
+      "form": "cake_or_meal",
+      "appearance": "Hard slabs or pieces with visible hull bits",
+      "size_shape": "Chunks",
+      "colour": "Dark brown to greyish-brown",
+      "texture_smell": "Visible white cotton lint/fibres and black hull fragments",
+      "confused_with": [
+        "mustard_cake",
+        "groundnut_cake"
+      ],
+      "how_to_tell_apart": "White lint fibres and black hull pieces are the giveaway"
+    },
+    {
+      "id": "groundnut_cake",
+      "form": "cake_or_meal",
+      "appearance": "Cake pieces or flakes",
+      "size_shape": "Chunks or flakes",
+      "colour": "Light to medium brown, sometimes with red-pink skin bits",
+      "texture_smell": "Nutty smell, oily",
+      "confused_with": [
+        "mustard_cake",
+        "cottonseed_cake"
+      ],
+      "how_to_tell_apart": "Lighter brown, nutty smell, pink skin bits"
+    },
+    {
+      "id": "guar_churi",
+      "form": "cake_or_meal",
+      "appearance": "Coarse meal: powder with flakes and seed-coat fragments",
+      "size_shape": "Coarse powder",
+      "colour": "Yellowish-brown to beige",
+      "texture_smell": "Dry, slightly beany smell",
+      "confused_with": [
+        "guar_korma",
+        "wheat_bran"
+      ],
+      "how_to_tell_apart": "Coarser and darker than korma; more husk"
+    },
+    {
+      "id": "guar_korma",
+      "form": "cake_or_meal",
+      "appearance": "Fine granules or powder",
+      "size_shape": "Fine to granular",
+      "colour": "Cream, beige or pale yellow",
+      "texture_smell": "Dry, uniform",
+      "confused_with": [
+        "guar_churi"
+      ],
+      "how_to_tell_apart": "Paler and more uniform than churi; often bought in labelled bags"
+    },
+    {
+      "id": "compound_feed_bis2",
+      "form": "cake_or_meal",
+      "appearance": "Uniform pellets or mash",
+      "size_shape": "Pellets 4-8 mm or mash",
+      "colour": "Brown to greyish-brown",
+      "texture_smell": "Uniform; often in a branded bag",
+      "confused_with": [
+        "mustard_cake"
+      ],
+      "how_to_tell_apart": "Uniform cylindrical pellets; read the bag label"
+    },
+    {
+      "id": "bajra_stover",
+      "form": "dry_roughage",
+      "appearance": "Long, thick stalks with dried strap-like leaves; pith inside the stem; sometimes the stub of the ear head",
+      "size_shape": "Stems 1-2 cm thick; chaffed pieces 2-5 cm",
+      "colour": "Pale yellow-brown to beige; leaves greyish-tan",
+      "texture_smell": "Dry, pithy stem interior",
+      "confused_with": [
+        "jowar_stover",
+        "wheat_straw"
+      ],
+      "how_to_tell_apart": "Thinner stems and narrower leaves than jowar; much thicker than wheat bhusa"
+    },
+    {
+      "id": "jowar_stover",
+      "form": "dry_roughage",
+      "appearance": "Thick stalks with broad leaves that have a white central rib",
+      "size_shape": "Stems 1.5-2.5 cm thick",
+      "colour": "Light brown to straw; stem may stay greenish",
+      "texture_smell": "Juicier, sweet-tasting pith",
+      "confused_with": [
+        "bajra_stover"
+      ],
+      "how_to_tell_apart": "Broader leaves with a clear white midrib; thicker stems"
+    },
+    {
+      "id": "wheat_straw",
+      "form": "dry_roughage",
+      "appearance": "Fine, short, hollow chopped straw (bhusa)",
+      "size_shape": "Pieces 1-3 cm, very light",
+      "colour": "Golden yellow",
+      "texture_smell": "Light, fluffy, hollow tubes",
+      "confused_with": [
+        "barley_straw",
+        "wheat_straw_urea_treated"
+      ],
+      "how_to_tell_apart": "Golden, hollow and fine; no leaves or pods"
+    },
+    {
+      "id": "wheat_straw_urea_treated",
+      "form": "dry_roughage",
+      "appearance": "Bhusa that looks moist and darker",
+      "size_shape": "Same as bhusa",
+      "colour": "Darker yellow-brown than normal bhusa",
+      "texture_smell": "Strong ammonia smell when opened",
+      "confused_with": [
+        "wheat_straw"
+      ],
+      "how_to_tell_apart": "Ammonia smell and darker colour: ask the farmer"
+    },
+    {
+      "id": "barley_straw",
+      "form": "dry_roughage",
+      "appearance": "Chopped straw similar to wheat bhusa",
+      "size_shape": "1-3 cm",
+      "colour": "Pale yellow, slightly softer",
+      "texture_smell": "Soft, light",
+      "confused_with": [
+        "wheat_straw"
+      ],
+      "how_to_tell_apart": "Very hard to tell from wheat bhusa: ask the farmer"
+    },
+    {
+      "id": "gram_straw",
+      "form": "dry_roughage",
+      "appearance": "Short brown branched stems with tiny leaflets and empty puffy pod shells",
+      "size_shape": "Fine, tangled",
+      "colour": "Brown to greyish-brown",
+      "texture_smell": "Brittle; small inflated pod husks",
+      "confused_with": [
+        "moth_haulm",
+        "moong_haulm"
+      ],
+      "how_to_tell_apart": "Small puffy chickpea pod shells"
+    },
+    {
+      "id": "moth_haulm",
+      "form": "dry_roughage",
+      "appearance": "Fine tangled thin stems with small dried leaves (deeply cut leaflets) and thin pod shells",
+      "size_shape": "Fine, wiry, tangled mass",
+      "colour": "Brown to greenish-tan",
+      "texture_smell": "Soft, leafy; leaves crumble",
+      "confused_with": [
+        "moong_haulm",
+        "groundnut_haulm"
+      ],
+      "how_to_tell_apart": "Very fine, wiry and tangled; small deeply cut leaflets"
+    },
+    {
+      "id": "moong_haulm",
+      "form": "dry_roughage",
+      "appearance": "Thin stems with larger dried three-part leaves and dark slender pod shells",
+      "size_shape": "Fine to medium",
+      "colour": "Greenish-brown; pods dark brown/black",
+      "texture_smell": "Slightly hairy pods",
+      "confused_with": [
+        "moth_haulm"
+      ],
+      "how_to_tell_apart": "Larger leaflets and black slender pods"
+    },
+    {
+      "id": "groundnut_haulm",
+      "form": "dry_roughage",
+      "appearance": "Thin stems with many small oval leaflets (groups of four)",
+      "size_shape": "Fine to medium",
+      "colour": "Green-brown to olive",
+      "texture_smell": "Leafy; may carry soil",
+      "confused_with": [
+        "moth_haulm"
+      ],
+      "how_to_tell_apart": "Small rounded leaflets in fours; sometimes soil or pod bits"
+    },
+    {
+      "id": "guar_straw",
+      "form": "dry_roughage",
+      "appearance": "Stiff, upright angular stems with clusters of pod shells",
+      "size_shape": "Medium-thick stems",
+      "colour": "Grey-brown",
+      "texture_smell": "Woody, stiff",
+      "confused_with": [
+        "bajra_stover"
+      ],
+      "how_to_tell_apart": "Angular woody stems with pod clusters, no strap leaves"
+    },
+    {
+      "id": "sewan_grass_hay",
+      "form": "dry_roughage",
+      "appearance": "Grass hay with fine stems and long narrow leaves, cylindrical seed heads",
+      "size_shape": "Long, fine",
+      "colour": "Straw to greyish-green",
+      "texture_smell": "Soft grass",
+      "confused_with": [
+        "dhaman_grass_hay"
+      ],
+      "how_to_tell_apart": "Hard to tell apart: ask the farmer"
+    },
+    {
+      "id": "dhaman_grass_hay",
+      "form": "dry_roughage",
+      "appearance": "Grass hay with bristly bottle-brush seed heads",
+      "size_shape": "Long, fine",
+      "colour": "Straw to greyish",
+      "texture_smell": "Bristly seed heads",
+      "confused_with": [
+        "sewan_grass_hay"
+      ],
+      "how_to_tell_apart": "Bristly, bottle-brush seed heads"
+    },
+    {
+      "id": "khejri_leaves",
+      "form": "tree_leaves",
+      "appearance": "Masses of tiny dried leaflets (feathery, twice-divided leaves) with small twigs and thorns",
+      "size_shape": "Leaflets only a few mm",
+      "colour": "Grey-green to olive-brown",
+      "texture_smell": "Very fine, crumbly; prickly twigs",
+      "confused_with": [
+        "jharber_leaves"
+      ],
+      "how_to_tell_apart": "Leaflets are tiny and feathery, not round"
+    },
+    {
+      "id": "jharber_leaves",
+      "form": "tree_leaves",
+      "appearance": "Small round to oval leaves with thorny zig-zag twigs",
+      "size_shape": "Leaves 1-2 cm",
+      "colour": "Yellow-green to brown when dried",
+      "texture_smell": "Crisp leaves; hooked thorns",
+      "confused_with": [
+        "khejri_leaves"
+      ],
+      "how_to_tell_apart": "Round leaves 1-2 cm with hooked thorns"
+    },
+    {
+      "id": "ardu_leaves",
+      "form": "tree_leaves",
+      "appearance": "Large compound leaves with many long toothed leaflets",
+      "size_shape": "Leaflets 5-10 cm",
+      "colour": "Green (fresh) to olive",
+      "texture_smell": "Soft leaflets",
+      "confused_with": [
+        "bajra_green"
+      ],
+      "how_to_tell_apart": "Long separate leaflets along a central stalk"
+    },
+    {
+      "id": "bajra_green",
+      "form": "green_fodder",
+      "appearance": "Green leafy stalks with long strap-shaped leaves",
+      "size_shape": "Long stalks",
+      "colour": "Bright to dark green",
+      "texture_smell": "Fresh, juicy",
+      "confused_with": [
+        "jowar_green"
+      ],
+      "how_to_tell_apart": "Narrower leaves, hairy leaf sheath; jowar has a white midrib"
+    },
+    {
+      "id": "jowar_green",
+      "form": "green_fodder",
+      "appearance": "Green stalks with broad leaves and a white central rib",
+      "size_shape": "Long stalks",
+      "colour": "Green",
+      "texture_smell": "Juicy",
+      "confused_with": [
+        "bajra_green"
+      ],
+      "how_to_tell_apart": "Broad leaves with clear white midrib"
+    },
+    {
+      "id": "cowpea_green",
+      "form": "green_fodder",
+      "appearance": "Climbing vine with large three-part leaves",
+      "size_shape": "Leaflets 6-12 cm",
+      "colour": "Dark green",
+      "texture_smell": "Soft",
+      "confused_with": [
+        "guar_green"
+      ],
+      "how_to_tell_apart": "Broad smooth three-part leaves"
+    },
+    {
+      "id": "guar_green",
+      "form": "green_fodder",
+      "appearance": "Upright plant with toothed three-part leaves and clusters of small pods",
+      "size_shape": "Leaflets 3-6 cm",
+      "colour": "Green",
+      "texture_smell": "Slightly rough",
+      "confused_with": [
+        "cowpea_green"
+      ],
+      "how_to_tell_apart": "Upright; pods in clusters along the stem"
+    },
+    {
+      "id": "lucerne_green",
+      "form": "green_fodder",
+      "appearance": "Fine stems with small three-part leaflets; purple flowers",
+      "size_shape": "Leaflets 1-2 cm",
+      "colour": "Bright green",
+      "texture_smell": "Soft",
+      "confused_with": [
+        "cowpea_green"
+      ],
+      "how_to_tell_apart": "Small leaflets, purple flowers"
+    },
+    {
+      "id": "mineral_mixture",
+      "form": "powder_supplement",
+      "appearance": "Fine powder, usually from a labelled bag",
+      "size_shape": "Fine powder",
+      "colour": "Grey-white to light brown",
+      "texture_smell": "Dry, chalky",
+      "confused_with": [
+        "salt"
+      ],
+      "how_to_tell_apart": "Read the bag; salt is white crystals"
+    },
+    {
+      "id": "salt",
+      "form": "powder_supplement",
+      "appearance": "White crystals or fine powder",
+      "size_shape": "Crystals",
+      "colour": "White",
+      "texture_smell": "Salty",
+      "confused_with": [
+        "mineral_mixture"
+      ],
+      "how_to_tell_apart": "Clear/white crystals"
+    }
+  ]
+}

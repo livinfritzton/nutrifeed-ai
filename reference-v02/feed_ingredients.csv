@@ -1,0 +1,37 @@
+﻿id,name_en,name_hi,local_names,category,dm_pct,cp_typ,cp_min,cp_max,tdn_typ,tdn_min,tdn_max,ndf_typ,ca_pct,p_pct,max_kg_asfed,max_pct_dm,fixed_g_per_day,cautions,source_type,confidence
+bajra_stover,Pearl millet stover,बाजरा कड़बी,kadbi; karbi,roughage_dry,90,4.5,3.5,6.0,50,45,55,70,0.35,0.1,,,,"Drought-stressed stover can carry high nitrate: avoid feeding large amounts of stunted, dark-green stover after drought | Reject mouldy or rain-damaged stacks",literature_typical,medium
+jowar_stover,Sorghum stover,ज्वार कड़बी,jowar kadbi,roughage_dry,90,4.0,3.0,6.0,52,47,56,68,0.35,0.12,,,,Never feed young/stunted green sorghum (prussic acid risk); dry mature stover is safe,literature_typical,medium
+wheat_straw,Wheat straw,गेहूं भूसा,bhusa; toori,roughage_dry,90,3.5,2.5,4.5,42,38,48,78,0.25,0.08,,,,Very low protein: needs a protein source or urea treatment,literature_typical,medium
+wheat_straw_urea_treated,Urea-treated wheat straw (4% urea),यूरिया उपचारित भूसा,urea bhusa,roughage_dry,80,8.5,7.0,10.0,50,46,55,74,0.25,0.08,,60,,"Must be prepared correctly (4 kg urea in 40 L water per 100 kg straw, sealed ~3 weeks). Never feed urea directly | Air the straw before feeding",literature_typical,medium
+gram_straw,Chickpea straw,चना भूसा,chana bhusa; khar,roughage_dry,90,6.0,5.0,8.0,48,44,52,60,1.2,0.12,,,,,literature_typical,medium
+barley_straw,Barley straw,जौ भूसा,jau bhusa,roughage_dry,90,4.0,3.0,5.0,45,40,50,75,0.3,0.08,,,,,literature_typical,low
+moth_haulm,Moth bean haulm,मोठ चारा,moth chara; moth ka bhusa,roughage_dry,90,10.0,8.0,12.0,52,48,56,50,1.5,0.15,,,,Leafy haulm is better than stemmy; leaf loss in handling lowers protein,literature_typical,medium
+moong_haulm,Green gram haulm,मूंग चारा,moong chara,roughage_dry,90,10.0,8.0,12.0,52,48,56,52,1.4,0.15,,,,,literature_typical,medium
+groundnut_haulm,Groundnut haulm,मूंगफली चारा,mungfali chara; pala (groundnut),roughage_dry,90,11.0,9.0,14.0,55,50,60,45,1.5,0.15,,,,Moulds easily if baled or stored damp: check before feeding,literature_typical,medium
+guar_straw,Cluster bean straw,ग्वार फलगटी,guar phalgati; guar gotar,roughage_dry,90,7.0,5.0,9.0,45,40,50,60,1.0,0.1,,,,,cited,low
+sewan_grass_hay,Sewan grass hay (Lasiurus sindicus),सेवण घास,sewan,roughage_dry,90,6.0,4.0,9.0,50,45,55,70,0.4,0.12,,,,Quality falls sharply after flowering,literature_typical,low
+dhaman_grass_hay,Dhaman/anjan grass hay (Cenchrus),धामन घास,dhaman; anjan,roughage_dry,90,6.0,4.0,9.0,50,45,55,70,0.4,0.12,,,,,literature_typical,low
+bajra_green,Green pearl millet fodder,हरा बाजरा,hara bajra,roughage_green,20,8.0,7.0,10.0,58,54,62,62,0.5,0.25,,,,Heavily fertilised young bajra can be high in nitrate,literature_typical,medium
+jowar_green,Green sorghum fodder,हरी ज्वार,chari,roughage_green,25,7.0,6.0,9.0,58,54,62,62,0.4,0.2,,,,Feed only after flowering (prussic acid/HCN risk in young or drought-stressed plants),literature_typical,medium
+cowpea_green,Green cowpea fodder,लोबिया,lobia; chawla,roughage_green,18,17.0,15.0,20.0,60,56,64,45,1.3,0.3,,,,,literature_typical,medium
+guar_green,Green cluster bean fodder,हरा ग्वार,hara guar,roughage_green,18,15.0,12.0,17.0,58,54,62,45,1.2,0.25,,,,,literature_typical,low
+lucerne_green,Lucerne (green),रिजका,rijka; rajka,roughage_green,20,20.0,17.0,23.0,60,56,64,42,1.6,0.3,,,,Wilt before feeding large amounts (bloat risk),literature_typical,medium
+khejri_leaves,Khejri leaves (Prosopis cineraria),लूंग (खेजड़ी पत्ती),loong; loong,tree_leaves,90,12.0,11.0,14.0,40,38,45,50,1.92,0.18,,30,,Contains about 8-10% tannins: not the whole diet | Tree leaves together: max 30% of total DM,cited,medium
+jharber_leaves,Jhar-ber leaves (Ziziphus nummularia),पाला (झड़बेर पत्ती),pala,tree_leaves,90,13.0,12.0,18.6,45,40,50,45,1.5,0.15,,30,,High CP but low digestibility (~36%) | Tree leaves together: max 30% of total DM,cited,low
+ardu_leaves,Ardu leaves (Ailanthus excelsa),अरडू पत्ती,arru; adusa,tree_leaves,90,21.8,18.0,22.0,60,55,65,35,2.0,0.2,,20,,Traditionally a goat/sheep fodder: use small amounts for cattle | Tree leaves together: max 30% of total DM,cited,low
+bajra_grain,Pearl millet grain,बाजरा दाना,bajra,energy_concentrate,90,11.0,10.0,13.0,75,70,80,15,0.05,0.35,3.5,,,"Crush or soak before feeding | Reject damp, musty or discoloured grain (mould/aflatoxin risk); dark, irregular bodies may be ergot",literature_typical,medium
+jowar_grain,Sorghum grain,ज्वार दाना,jowar,energy_concentrate,90,10.0,9.0,12.0,73,70,78,15,0.05,0.3,3.5,,,Crush before feeding,literature_typical,medium
+barley_grain,Barley grain,जौ,jau,energy_concentrate,90,11.0,10.0,12.5,76,72,80,20,0.06,0.38,3.0,,,Crush before feeding,literature_typical,medium
+maize_grain,Maize grain,मक्का,makka,energy_concentrate,90,9.0,8.0,10.0,80,77,85,12,0.03,0.3,3.0,,,Check for mould (aflatoxin risk),literature_typical,medium
+wheat_bran,Wheat bran,गेहूं चोकर,chokar,energy_concentrate,89,15.0,14.0,17.0,65,62,70,45,0.12,1.1,3.0,,,"High P, low Ca: balance with mineral mixture",literature_typical,medium
+moth_grain,Moth bean grain,मोठ दाना,moth,protein_concentrate,90,23.0,22.0,25.0,75,70,78,18,0.15,0.4,1.0,,,"A human-food pulse: usually better sold than fed | Feed only broken/damaged grain, soaked or cooked (anti-nutritional factors)",literature_typical,medium
+pulse_chuni,Pulse mill by-product (moth/moong chuni),दाल चूनी,chuni,protein_concentrate,90,17.0,14.0,20.0,65,60,70,35,0.4,0.4,2.0,,,Quality varies by mill and batch,literature_typical,low
+mustard_cake,Mustard cake (expeller),सरसों खल,sarson khal,protein_concentrate,92,35.0,32.0,38.0,70,66,74,28,0.6,1.0,2.0,,,Contains glucosinolates: keep within limit,literature_typical,medium
+cottonseed_cake,Cottonseed cake (undecorticated),बिनौला खल,binola khal,protein_concentrate,92,23.0,20.0,26.0,68,64,72,40,0.2,0.8,2.5,,,Gossypol: keep within limit; avoid for young calves,literature_typical,medium
+groundnut_cake,Groundnut cake,मूंगफली खल,mungfali khal,protein_concentrate,92,45.0,40.0,48.0,75,72,78,20,0.2,0.6,1.5,,,"High aflatoxin risk if stored damp: buy fresh, reject musty cake",literature_typical,medium
+guar_churi,Guar meal (churi),ग्वार चूरी,guar churi; guar meal,protein_concentrate,90,40.0,35.0,45.0,70,65,74,25,0.3,0.5,,10,,Anti-nutritional factors and residual gum: may need processing; poor palatability at high levels | Keep within 5-12% of ruminant diet,cited,medium
+guar_korma,"Guar meal, high protein (korma)",ग्वार कोरमा,korma,protein_concentrate,92,47.0,42.0,55.0,72,68,76,18,0.3,0.55,,10,,Same cautions as guar churi | Supplier protein claims vary widely (42-60%): use the bag label,cited,low
+taramira_cake,Taramira cake (Eruca sativa),तारामीरा खल,taramira khal,protein_concentrate,92,32.0,28.0,35.0,65,60,70,30,0.6,0.9,1.0,,,Glucosinolates and pungency: small amounts only,literature_typical,low
+compound_feed_bis2,Compound cattle feed (BIS Type II),पशु आहार (दाना),pashu aahar; dana,protein_concentrate,90,20.0,18.0,22.0,65,62,70,30,0.8,0.5,,,,Use values printed on the bag when available,literature_typical,medium
+mineral_mixture,Area-specific mineral mixture,खनिज मिश्रण,mineral mixture,supplement,95,0,0,0,0,0,0,0,20.0,10.0,,,50 + 10 per litre of milk above 5 L (cap 120),"Use a BIS-certified, area-specific mixture",literature_typical,medium
+salt,Common salt,नमक,namak,supplement,99,0,0,0,0,0,0,0,0.0,0.0,,,30,,literature_typical,high

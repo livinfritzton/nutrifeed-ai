@@ -11,6 +11,9 @@ class AnimalProfile(BaseSchema):
     animal_type: Literal["dairy_cow"] = "dairy_cow"
     body_weight_kg: float = Field(gt=0)
     milk_yield_liters: float = Field(ge=0)
+    milk_fat_pct: float = Field(default=4, ge=3, le=5)
+    lactation_number: Literal["first", "second", "later"] = "later"
+    scope_confirmed: bool = False
     lactation_stage: Literal["early", "mid", "late"] = "mid"
 
 

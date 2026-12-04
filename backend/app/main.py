@@ -128,14 +128,13 @@ def explain_formulation(request: AdvisoryRequest):
 
 from fastapi.middleware.cors import CORSMiddleware
 
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=[
-        "http://localhost:8081",
-        "http://127.0.0.1:8081",
-        "http://172.21.166.132:8081",
-    ],
-    allow_credentials=False,
-    allow_methods=["GET", "POST", "OPTIONS"],
-    allow_headers=["Content-Type"],
-)
+import os
+from app.engines.reference import router as reference_router
+app.include_router(reference_router)
+app.add_middleware(CORSMiddleware, allow_origins=os.getenv("CORS_ORIGINS", "http://localhost:8081,http://127.0.0.1:8081").split(","), allow_methods=["GET","POST","OPTIONS"], allow_headers=["Content-Type"])
+
+from app.visual_guide import router as visual_router
+app.include_router(visual_router)
+
+from app.services.vision import router as vision_router
+app.include_router(vision_router)

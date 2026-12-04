@@ -1,0 +1,635 @@
+{
+  "version": "0.1.0",
+  "as_of": "2026-12-04",
+  "currency": "INR",
+  "unit": "INR per kg, as fed",
+  "region": "Rajasthan (statewide indicative)",
+  "warning": "Prices move weekly. Let the farmer edit every price; show the source and date next to defaults.",
+  "msp_reference_2026_27": {
+    "bajra_inr_per_quintal": 2900,
+    "maize_inr_per_quintal": 2410,
+    "jowar_hybrid_inr_per_quintal": 4023,
+    "source": "Govt of India KMS 2026-27 MSP announcement (newsonair.gov.in)"
+  },
+  "live_price_source_suggestion": "Agmarknet / data.gov.in daily mandi prices API",
+  "seasonal_multipliers": {
+    "note": "Assumed monthly price multipliers (1.00 = typical). Replace with Agmarknet history when available.",
+    "kharif_grain": {
+      "Jan": 0.98,
+      "Feb": 1.0,
+      "Mar": 1.0,
+      "Apr": 1.02,
+      "May": 1.03,
+      "Jun": 1.05,
+      "Jul": 1.07,
+      "Aug": 1.08,
+      "Sep": 1.0,
+      "Oct": 0.93,
+      "Nov": 0.92,
+      "Dec": 0.95
+    },
+    "dry_roughage": {
+      "Jan": 0.95,
+      "Feb": 0.95,
+      "Mar": 1.0,
+      "Apr": 1.1,
+      "May": 1.2,
+      "Jun": 1.25,
+      "Jul": 1.2,
+      "Aug": 1.05,
+      "Sep": 0.95,
+      "Oct": 0.85,
+      "Nov": 0.85,
+      "Dec": 0.9
+    },
+    "wheat_by_products": {
+      "Jan": 1.05,
+      "Feb": 1.05,
+      "Mar": 0.95,
+      "Apr": 0.9,
+      "May": 0.92,
+      "Jun": 0.95,
+      "Jul": 1.0,
+      "Aug": 1.0,
+      "Sep": 1.02,
+      "Oct": 1.03,
+      "Nov": 1.05,
+      "Dec": 1.05
+    }
+  },
+  "items": [
+    {
+      "id": "bajra_stover",
+      "min": 5,
+      "typ": 7,
+      "max": 10,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "Rises sharply in drought years and Apr-Jul",
+      "seasonal_group": "dry_roughage",
+      "protein_g_per_inr10": 58,
+      "inr_per_kg_dm": 7.8
+    },
+    {
+      "id": "jowar_stover",
+      "min": 5,
+      "typ": 7,
+      "max": 9,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": "dry_roughage",
+      "protein_g_per_inr10": 51,
+      "inr_per_kg_dm": 7.8
+    },
+    {
+      "id": "wheat_straw",
+      "min": 5,
+      "typ": 7,
+      "max": 10,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "Cheapest right after Mar-Apr harvest",
+      "seasonal_group": "wheat_by_products",
+      "protein_g_per_inr10": 45,
+      "inr_per_kg_dm": 7.8
+    },
+    {
+      "id": "wheat_straw_urea_treated",
+      "min": 7,
+      "typ": 8,
+      "max": 11,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "Straw cost + ~Rs 1/kg for urea and labour",
+      "seasonal_group": "wheat_by_products",
+      "protein_g_per_inr10": 85,
+      "inr_per_kg_dm": 10.0
+    },
+    {
+      "id": "gram_straw",
+      "min": 5,
+      "typ": 7,
+      "max": 9,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": "wheat_by_products",
+      "protein_g_per_inr10": 77,
+      "inr_per_kg_dm": 7.8
+    },
+    {
+      "id": "barley_straw",
+      "min": 4,
+      "typ": 6,
+      "max": 8,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": "wheat_by_products",
+      "protein_g_per_inr10": 60,
+      "inr_per_kg_dm": 6.7
+    },
+    {
+      "id": "moth_haulm",
+      "min": 7,
+      "typ": 10,
+      "max": 14,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "Valued residue; often not sold",
+      "seasonal_group": "dry_roughage",
+      "protein_g_per_inr10": 90,
+      "inr_per_kg_dm": 11.1
+    },
+    {
+      "id": "moong_haulm",
+      "min": 7,
+      "typ": 10,
+      "max": 14,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": "dry_roughage",
+      "protein_g_per_inr10": 90,
+      "inr_per_kg_dm": 11.1
+    },
+    {
+      "id": "groundnut_haulm",
+      "min": 8,
+      "typ": 11,
+      "max": 15,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": "dry_roughage",
+      "protein_g_per_inr10": 90,
+      "inr_per_kg_dm": 12.2
+    },
+    {
+      "id": "guar_straw",
+      "min": 4,
+      "typ": 6,
+      "max": 8,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": "dry_roughage",
+      "protein_g_per_inr10": 105,
+      "inr_per_kg_dm": 6.7
+    },
+    {
+      "id": "sewan_grass_hay",
+      "min": 5,
+      "typ": 7,
+      "max": 10,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": "dry_roughage",
+      "protein_g_per_inr10": 77,
+      "inr_per_kg_dm": 7.8
+    },
+    {
+      "id": "dhaman_grass_hay",
+      "min": 5,
+      "typ": 7,
+      "max": 10,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": "dry_roughage",
+      "protein_g_per_inr10": 77,
+      "inr_per_kg_dm": 7.8
+    },
+    {
+      "id": "bajra_green",
+      "min": 2,
+      "typ": 3,
+      "max": 4,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "Own-grown: count as opportunity cost",
+      "seasonal_group": null,
+      "protein_g_per_inr10": 53,
+      "inr_per_kg_dm": 15.0
+    },
+    {
+      "id": "jowar_green",
+      "min": 2,
+      "typ": 3,
+      "max": 4,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": null,
+      "protein_g_per_inr10": 58,
+      "inr_per_kg_dm": 12.0
+    },
+    {
+      "id": "cowpea_green",
+      "min": 2,
+      "typ": 3,
+      "max": 5,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": null,
+      "protein_g_per_inr10": 102,
+      "inr_per_kg_dm": 16.7
+    },
+    {
+      "id": "guar_green",
+      "min": 2,
+      "typ": 3,
+      "max": 4,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": null,
+      "protein_g_per_inr10": 90,
+      "inr_per_kg_dm": 16.7
+    },
+    {
+      "id": "lucerne_green",
+      "min": 3,
+      "typ": 4,
+      "max": 6,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": null,
+      "protein_g_per_inr10": 100,
+      "inr_per_kg_dm": 20.0
+    },
+    {
+      "id": "khejri_leaves",
+      "min": 0,
+      "typ": 3,
+      "max": 8,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "Usually own trees (cost ~0); sold in lean season",
+      "seasonal_group": null,
+      "protein_g_per_inr10": 360,
+      "inr_per_kg_dm": 3.3
+    },
+    {
+      "id": "jharber_leaves",
+      "min": 0,
+      "typ": 3,
+      "max": 8,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "Usually collected; sold as pala in lean season",
+      "seasonal_group": null,
+      "protein_g_per_inr10": 390,
+      "inr_per_kg_dm": 3.3
+    },
+    {
+      "id": "ardu_leaves",
+      "min": 0,
+      "typ": 2,
+      "max": 5,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": null,
+      "protein_g_per_inr10": 981,
+      "inr_per_kg_dm": 2.2
+    },
+    {
+      "id": "bajra_grain",
+      "min": 18,
+      "typ": 20,
+      "max": 23,
+      "source": {
+        "type": "cited",
+        "refs": [
+          "Rajasthan APMC prices via NaPanta, May-Jun 2026: mostly Rs 1,800-2,200/quintal; Kota Rs 2,278 on 8 Jun 2026",
+          "MSP 2026-27 Rs 2,900/quintal (newsonair.gov.in)"
+        ]
+      },
+      "note": "Mandi price currently below MSP",
+      "seasonal_group": "kharif_grain",
+      "protein_g_per_inr10": 50,
+      "inr_per_kg_dm": 22.2
+    },
+    {
+      "id": "jowar_grain",
+      "min": 22,
+      "typ": 28,
+      "max": 40,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": "kharif_grain",
+      "protein_g_per_inr10": 32,
+      "inr_per_kg_dm": 31.1
+    },
+    {
+      "id": "barley_grain",
+      "min": 20,
+      "typ": 21,
+      "max": 24,
+      "source": {
+        "type": "cited",
+        "refs": [
+          "Bikaner mandi via khetiwadi.com, Jun 2026: barley Rs 2,000-2,100/quintal"
+        ]
+      },
+      "note": "",
+      "seasonal_group": null,
+      "protein_g_per_inr10": 47,
+      "inr_per_kg_dm": 23.3
+    },
+    {
+      "id": "maize_grain",
+      "min": 20,
+      "typ": 23,
+      "max": 26,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "MSP 2026-27 Rs 2,410/quintal",
+      "seasonal_group": null,
+      "protein_g_per_inr10": 35,
+      "inr_per_kg_dm": 25.6
+    },
+    {
+      "id": "wheat_bran",
+      "min": 20,
+      "typ": 24,
+      "max": 28,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": "wheat_by_products",
+      "protein_g_per_inr10": 56,
+      "inr_per_kg_dm": 27.0
+    },
+    {
+      "id": "moth_grain",
+      "min": 48,
+      "typ": 53,
+      "max": 59,
+      "source": {
+        "type": "cited",
+        "refs": [
+          "Bikaner mandi via khetiwadi.com, 2025: Rs 4,800-5,865/quintal"
+        ]
+      },
+      "note": "Human-food pulse",
+      "seasonal_group": "kharif_grain",
+      "protein_g_per_inr10": 39,
+      "inr_per_kg_dm": 58.9
+    },
+    {
+      "id": "pulse_chuni",
+      "min": 18,
+      "typ": 24,
+      "max": 30,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": null,
+      "protein_g_per_inr10": 64,
+      "inr_per_kg_dm": 26.7
+    },
+    {
+      "id": "mustard_cake",
+      "min": 26,
+      "typ": 32,
+      "max": 38,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": null,
+      "protein_g_per_inr10": 101,
+      "inr_per_kg_dm": 34.8
+    },
+    {
+      "id": "cottonseed_cake",
+      "min": 28,
+      "typ": 34,
+      "max": 40,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": null,
+      "protein_g_per_inr10": 62,
+      "inr_per_kg_dm": 37.0
+    },
+    {
+      "id": "groundnut_cake",
+      "min": 42,
+      "typ": 50,
+      "max": 58,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": null,
+      "protein_g_per_inr10": 83,
+      "inr_per_kg_dm": 54.3
+    },
+    {
+      "id": "guar_churi",
+      "min": 28,
+      "typ": 30,
+      "max": 32,
+      "source": {
+        "type": "cited",
+        "refs": [
+          "IndiaMart / TradeIndia supplier listings: churi ~Rs 28-32/kg; korma ~Rs 44-58/kg"
+        ]
+      },
+      "note": "",
+      "seasonal_group": null,
+      "protein_g_per_inr10": 120,
+      "inr_per_kg_dm": 33.3
+    },
+    {
+      "id": "guar_korma",
+      "min": 44,
+      "typ": 48,
+      "max": 58,
+      "source": {
+        "type": "cited",
+        "refs": [
+          "IndiaMart / TradeIndia supplier listings: churi ~Rs 28-32/kg; korma ~Rs 44-58/kg"
+        ]
+      },
+      "note": "",
+      "seasonal_group": null,
+      "protein_g_per_inr10": 90,
+      "inr_per_kg_dm": 52.2
+    },
+    {
+      "id": "taramira_cake",
+      "min": 22,
+      "typ": 28,
+      "max": 34,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": null,
+      "protein_g_per_inr10": 105,
+      "inr_per_kg_dm": 30.4
+    },
+    {
+      "id": "compound_feed_bis2",
+      "min": 24,
+      "typ": 30,
+      "max": 36,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "Use the cooperative's sale price",
+      "seasonal_group": null,
+      "protein_g_per_inr10": 60,
+      "inr_per_kg_dm": 33.3
+    },
+    {
+      "id": "mineral_mixture",
+      "min": 80,
+      "typ": 110,
+      "max": 150,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": null
+    },
+    {
+      "id": "salt",
+      "min": 10,
+      "typ": 15,
+      "max": 20,
+      "source": {
+        "type": "estimate",
+        "refs": [
+          "Team estimate for Rajasthan; confirm with local traders/cooperative before demo"
+        ]
+      },
+      "note": "",
+      "seasonal_group": null
+    }
+  ]
+}

@@ -7,7 +7,8 @@
       "expo-router",
       "expo-image-picker",
       "expo-status-bar",
-      "expo-font"
+      "expo-font",
+      "expo-sharing"
     ],
     "orientation": "portrait"
   }

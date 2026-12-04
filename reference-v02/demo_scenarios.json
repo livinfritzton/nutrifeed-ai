@@ -1,0 +1,85 @@
+{
+  "version": "0.1.0",
+  "note": "Sample farmers for the demo, not real people",
+  "scenarios": [
+    {
+      "id": "kamla_barmer",
+      "title": "Is my cow eating enough?",
+      "farmer": "Kamla Devi (sample)",
+      "region": "western_arid",
+      "month": "Dec",
+      "animal": {
+        "species": "cattle",
+        "breed": "Tharparkar",
+        "bw_kg": 340,
+        "milk_l": 6,
+        "fat_pct": 4.8,
+        "lactation": "third"
+      },
+      "stock": {
+        "bajra_stover": 300,
+        "moth_haulm": 120,
+        "bajra_grain": 80,
+        "khejri_leaves": 40,
+        "guar_churi": 0
+      },
+      "goal": "Baseline balanced ration from own feeds; app may suggest buying a little guar churi or mustard cake"
+    },
+    {
+      "id": "ramesh_jodhpur",
+      "title": "My bajra looks wrong",
+      "farmer": "Ramesh (sample)",
+      "region": "western_arid",
+      "month": "May",
+      "animal": {
+        "species": "cattle",
+        "breed": "Gir",
+        "bw_kg": 370,
+        "milk_l": 8,
+        "fat_pct": 4.6,
+        "lactation": "second"
+      },
+      "stock": {
+        "bajra_stover": 150,
+        "wheat_straw": 150,
+        "moth_haulm": 120,
+        "bajra_grain": 100,
+        "mustard_cake": 45
+      },
+      "flagged": {
+        "bajra_grain": "dark spots and musty smell"
+      },
+      "goal": "Bajra excluded by the quality check; energy falls short -> app reports infeasible; adding wheat bran or barley from the market makes it feasible"
+    },
+    {
+      "id": "sita_nagaur",
+      "title": "Sell or feed my bajra?",
+      "farmer": "Sita (sample)",
+      "region": "western_arid",
+      "month": "Nov",
+      "animal": {
+        "species": "cattle",
+        "breed": "Rathi",
+        "bw_kg": 320,
+        "milk_l": 7,
+        "fat_pct": 4.8,
+        "lactation": "third"
+      },
+      "stock": {
+        "bajra_stover": 250,
+        "moong_haulm": 80,
+        "bajra_grain": 200,
+        "mustard_cake": 20
+      },
+      "price_overrides": [
+        {
+          "bajra_grain": 19
+        },
+        {
+          "bajra_grain": 28
+        }
+      ],
+      "goal": "At Rs 19/kg feeding bajra wins; at Rs 28/kg the optimiser shifts to cheaper energy and suggests selling some bajra"
+    }
+  ]
+}

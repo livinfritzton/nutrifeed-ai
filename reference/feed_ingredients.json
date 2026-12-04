@@ -1,0 +1,1950 @@
+{
+  "version": "0.1.0",
+  "as_of": "2026-12-04",
+  "basis": "Nutrients on dry-matter basis. as_fed_kg * dm_pct/100 = kg DM.",
+  "units": {
+    "cp_pct": "% of DM",
+    "tdn_pct": "% of DM",
+    "ndf_pct": "% of DM",
+    "ca_pct": "% of DM",
+    "p_pct": "% of DM"
+  },
+  "conservative_mode": "use nutrients.min instead of typ",
+  "ingredients": [
+    {
+      "id": "bajra_stover",
+      "name_en": "Pearl millet stover",
+      "name_hi": "बाजरा कड़बी",
+      "local_names": [
+        "kadbi",
+        "karbi"
+      ],
+      "category": "roughage_dry",
+      "roles": [
+        "fibre",
+        "energy"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 4.5,
+          "min": 3.5,
+          "max": 6.0
+        },
+        "tdn_pct": {
+          "typ": 50,
+          "min": 45,
+          "max": 55
+        },
+        "ndf_pct": {
+          "typ": 70,
+          "min": 65,
+          "max": 75
+        },
+        "ca_pct": 0.35,
+        "p_pct": 0.1
+      },
+      "limits": {
+        "max_pct_dm": null
+      },
+      "cautions": [
+        "Drought-stressed stover can carry high nitrate: avoid feeding large amounts of stunted, dark-green stover after drought",
+        "Reject mouldy or rain-damaged stacks"
+      ],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "jowar_stover",
+      "name_en": "Sorghum stover",
+      "name_hi": "ज्वार कड़बी",
+      "local_names": [
+        "jowar kadbi"
+      ],
+      "category": "roughage_dry",
+      "roles": [
+        "fibre",
+        "energy"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 4.0,
+          "min": 3.0,
+          "max": 6.0
+        },
+        "tdn_pct": {
+          "typ": 52,
+          "min": 47,
+          "max": 56
+        },
+        "ndf_pct": {
+          "typ": 68,
+          "min": 62,
+          "max": 74
+        },
+        "ca_pct": 0.35,
+        "p_pct": 0.12
+      },
+      "limits": {
+        "max_pct_dm": null
+      },
+      "cautions": [
+        "Never feed young/stunted green sorghum (prussic acid risk); dry mature stover is safe"
+      ],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "wheat_straw",
+      "name_en": "Wheat straw",
+      "name_hi": "गेहूं भूसा",
+      "local_names": [
+        "bhusa",
+        "toori"
+      ],
+      "category": "roughage_dry",
+      "roles": [
+        "fibre"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 3.5,
+          "min": 2.5,
+          "max": 4.5
+        },
+        "tdn_pct": {
+          "typ": 42,
+          "min": 38,
+          "max": 48
+        },
+        "ndf_pct": {
+          "typ": 78,
+          "min": 72,
+          "max": 82
+        },
+        "ca_pct": 0.25,
+        "p_pct": 0.08
+      },
+      "limits": {
+        "max_pct_dm": null
+      },
+      "cautions": [
+        "Very low protein: needs a protein source or urea treatment"
+      ],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "wheat_straw_urea_treated",
+      "name_en": "Urea-treated wheat straw (4% urea)",
+      "name_hi": "यूरिया उपचारित भूसा",
+      "local_names": [
+        "urea bhusa"
+      ],
+      "category": "roughage_dry",
+      "roles": [
+        "fibre",
+        "protein"
+      ],
+      "dm_pct": 80,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 8.5,
+          "min": 7.0,
+          "max": 10.0
+        },
+        "tdn_pct": {
+          "typ": 50,
+          "min": 46,
+          "max": 55
+        },
+        "ndf_pct": {
+          "typ": 74,
+          "min": 68,
+          "max": 78
+        },
+        "ca_pct": 0.25,
+        "p_pct": 0.08
+      },
+      "limits": {
+        "max_pct_dm": 60
+      },
+      "cautions": [
+        "Must be prepared correctly (4 kg urea in 40 L water per 100 kg straw, sealed ~3 weeks). Never feed urea directly",
+        "Air the straw before feeding"
+      ],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "gram_straw",
+      "name_en": "Chickpea straw",
+      "name_hi": "चना भूसा",
+      "local_names": [
+        "chana bhusa",
+        "khar"
+      ],
+      "category": "roughage_dry",
+      "roles": [
+        "fibre"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 6.0,
+          "min": 5.0,
+          "max": 8.0
+        },
+        "tdn_pct": {
+          "typ": 48,
+          "min": 44,
+          "max": 52
+        },
+        "ndf_pct": {
+          "typ": 60,
+          "min": 55,
+          "max": 66
+        },
+        "ca_pct": 1.2,
+        "p_pct": 0.12
+      },
+      "limits": {
+        "max_pct_dm": null
+      },
+      "cautions": [],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "barley_straw",
+      "name_en": "Barley straw",
+      "name_hi": "जौ भूसा",
+      "local_names": [
+        "jau bhusa"
+      ],
+      "category": "roughage_dry",
+      "roles": [
+        "fibre"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 4.0,
+          "min": 3.0,
+          "max": 5.0
+        },
+        "tdn_pct": {
+          "typ": 45,
+          "min": 40,
+          "max": 50
+        },
+        "ndf_pct": {
+          "typ": 75,
+          "min": 70,
+          "max": 80
+        },
+        "ca_pct": 0.3,
+        "p_pct": 0.08
+      },
+      "limits": {
+        "max_pct_dm": null
+      },
+      "cautions": [],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "low",
+      "optimise": true
+    },
+    {
+      "id": "moth_haulm",
+      "name_en": "Moth bean haulm",
+      "name_hi": "मोठ चारा",
+      "local_names": [
+        "moth chara",
+        "moth ka bhusa"
+      ],
+      "category": "roughage_dry",
+      "roles": [
+        "fibre",
+        "protein"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 10.0,
+          "min": 8.0,
+          "max": 12.0
+        },
+        "tdn_pct": {
+          "typ": 52,
+          "min": 48,
+          "max": 56
+        },
+        "ndf_pct": {
+          "typ": 50,
+          "min": 44,
+          "max": 56
+        },
+        "ca_pct": 1.5,
+        "p_pct": 0.15
+      },
+      "limits": {
+        "max_pct_dm": null
+      },
+      "cautions": [
+        "Leafy haulm is better than stemmy; leaf loss in handling lowers protein"
+      ],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "moong_haulm",
+      "name_en": "Green gram haulm",
+      "name_hi": "मूंग चारा",
+      "local_names": [
+        "moong chara"
+      ],
+      "category": "roughage_dry",
+      "roles": [
+        "fibre",
+        "protein"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 10.0,
+          "min": 8.0,
+          "max": 12.0
+        },
+        "tdn_pct": {
+          "typ": 52,
+          "min": 48,
+          "max": 56
+        },
+        "ndf_pct": {
+          "typ": 52,
+          "min": 46,
+          "max": 58
+        },
+        "ca_pct": 1.4,
+        "p_pct": 0.15
+      },
+      "limits": {
+        "max_pct_dm": null
+      },
+      "cautions": [],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "groundnut_haulm",
+      "name_en": "Groundnut haulm",
+      "name_hi": "मूंगफली चारा",
+      "local_names": [
+        "mungfali chara",
+        "pala (groundnut)"
+      ],
+      "category": "roughage_dry",
+      "roles": [
+        "fibre",
+        "protein"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 11.0,
+          "min": 9.0,
+          "max": 14.0
+        },
+        "tdn_pct": {
+          "typ": 55,
+          "min": 50,
+          "max": 60
+        },
+        "ndf_pct": {
+          "typ": 45,
+          "min": 40,
+          "max": 52
+        },
+        "ca_pct": 1.5,
+        "p_pct": 0.15
+      },
+      "limits": {
+        "max_pct_dm": null
+      },
+      "cautions": [
+        "Moulds easily if baled or stored damp: check before feeding"
+      ],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "guar_straw",
+      "name_en": "Cluster bean straw",
+      "name_hi": "ग्वार फलगटी",
+      "local_names": [
+        "guar phalgati",
+        "guar gotar"
+      ],
+      "category": "roughage_dry",
+      "roles": [
+        "fibre"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 7.0,
+          "min": 5.0,
+          "max": 9.0
+        },
+        "tdn_pct": {
+          "typ": 45,
+          "min": 40,
+          "max": 50
+        },
+        "ndf_pct": {
+          "typ": 60,
+          "min": 54,
+          "max": 66
+        },
+        "ca_pct": 1.0,
+        "p_pct": 0.1
+      },
+      "limits": {
+        "max_pct_dm": null
+      },
+      "cautions": [],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "cited",
+        "refs": [
+          "Feedipedia node 311 (names: guar straw, phalgati, gotar)",
+          "nutrients: literature_typical (verify)"
+        ]
+      },
+      "confidence": "low",
+      "optimise": true
+    },
+    {
+      "id": "sewan_grass_hay",
+      "name_en": "Sewan grass hay (Lasiurus sindicus)",
+      "name_hi": "सेवण घास",
+      "local_names": [
+        "sewan"
+      ],
+      "category": "roughage_dry",
+      "roles": [
+        "fibre"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 6.0,
+          "min": 4.0,
+          "max": 9.0
+        },
+        "tdn_pct": {
+          "typ": 50,
+          "min": 45,
+          "max": 55
+        },
+        "ndf_pct": {
+          "typ": 70,
+          "min": 64,
+          "max": 76
+        },
+        "ca_pct": 0.4,
+        "p_pct": 0.12
+      },
+      "limits": {
+        "max_pct_dm": null
+      },
+      "cautions": [
+        "Quality falls sharply after flowering"
+      ],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "low",
+      "optimise": true
+    },
+    {
+      "id": "dhaman_grass_hay",
+      "name_en": "Dhaman/anjan grass hay (Cenchrus)",
+      "name_hi": "धामन घास",
+      "local_names": [
+        "dhaman",
+        "anjan"
+      ],
+      "category": "roughage_dry",
+      "roles": [
+        "fibre"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 6.0,
+          "min": 4.0,
+          "max": 9.0
+        },
+        "tdn_pct": {
+          "typ": 50,
+          "min": 45,
+          "max": 55
+        },
+        "ndf_pct": {
+          "typ": 70,
+          "min": 64,
+          "max": 76
+        },
+        "ca_pct": 0.4,
+        "p_pct": 0.12
+      },
+      "limits": {
+        "max_pct_dm": null
+      },
+      "cautions": [],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "low",
+      "optimise": true
+    },
+    {
+      "id": "bajra_green",
+      "name_en": "Green pearl millet fodder",
+      "name_hi": "हरा बाजरा",
+      "local_names": [
+        "hara bajra"
+      ],
+      "category": "roughage_green",
+      "roles": [
+        "fibre",
+        "energy"
+      ],
+      "dm_pct": 20,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 8.0,
+          "min": 7.0,
+          "max": 10.0
+        },
+        "tdn_pct": {
+          "typ": 58,
+          "min": 54,
+          "max": 62
+        },
+        "ndf_pct": {
+          "typ": 62,
+          "min": 58,
+          "max": 66
+        },
+        "ca_pct": 0.5,
+        "p_pct": 0.25
+      },
+      "limits": {
+        "max_pct_dm": null
+      },
+      "cautions": [
+        "Heavily fertilised young bajra can be high in nitrate"
+      ],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "jowar_green",
+      "name_en": "Green sorghum fodder",
+      "name_hi": "हरी ज्वार",
+      "local_names": [
+        "chari"
+      ],
+      "category": "roughage_green",
+      "roles": [
+        "fibre",
+        "energy"
+      ],
+      "dm_pct": 25,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 7.0,
+          "min": 6.0,
+          "max": 9.0
+        },
+        "tdn_pct": {
+          "typ": 58,
+          "min": 54,
+          "max": 62
+        },
+        "ndf_pct": {
+          "typ": 62,
+          "min": 58,
+          "max": 68
+        },
+        "ca_pct": 0.4,
+        "p_pct": 0.2
+      },
+      "limits": {
+        "max_pct_dm": null
+      },
+      "cautions": [
+        "Feed only after flowering (prussic acid/HCN risk in young or drought-stressed plants)"
+      ],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "cowpea_green",
+      "name_en": "Green cowpea fodder",
+      "name_hi": "लोबिया",
+      "local_names": [
+        "lobia",
+        "chawla"
+      ],
+      "category": "roughage_green",
+      "roles": [
+        "protein",
+        "fibre"
+      ],
+      "dm_pct": 18,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 17.0,
+          "min": 15.0,
+          "max": 20.0
+        },
+        "tdn_pct": {
+          "typ": 60,
+          "min": 56,
+          "max": 64
+        },
+        "ndf_pct": {
+          "typ": 45,
+          "min": 40,
+          "max": 50
+        },
+        "ca_pct": 1.3,
+        "p_pct": 0.3
+      },
+      "limits": {
+        "max_pct_dm": null
+      },
+      "cautions": [],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "guar_green",
+      "name_en": "Green cluster bean fodder",
+      "name_hi": "हरा ग्वार",
+      "local_names": [
+        "hara guar"
+      ],
+      "category": "roughage_green",
+      "roles": [
+        "protein",
+        "fibre"
+      ],
+      "dm_pct": 18,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 15.0,
+          "min": 12.0,
+          "max": 17.0
+        },
+        "tdn_pct": {
+          "typ": 58,
+          "min": 54,
+          "max": 62
+        },
+        "ndf_pct": {
+          "typ": 45,
+          "min": 40,
+          "max": 52
+        },
+        "ca_pct": 1.2,
+        "p_pct": 0.25
+      },
+      "limits": {
+        "max_pct_dm": null
+      },
+      "cautions": [],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "low",
+      "optimise": true
+    },
+    {
+      "id": "lucerne_green",
+      "name_en": "Lucerne (green)",
+      "name_hi": "रिजका",
+      "local_names": [
+        "rijka",
+        "rajka"
+      ],
+      "category": "roughage_green",
+      "roles": [
+        "protein",
+        "fibre"
+      ],
+      "dm_pct": 20,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 20.0,
+          "min": 17.0,
+          "max": 23.0
+        },
+        "tdn_pct": {
+          "typ": 60,
+          "min": 56,
+          "max": 64
+        },
+        "ndf_pct": {
+          "typ": 42,
+          "min": 38,
+          "max": 48
+        },
+        "ca_pct": 1.6,
+        "p_pct": 0.3
+      },
+      "limits": {
+        "max_pct_dm": null
+      },
+      "cautions": [
+        "Wilt before feeding large amounts (bloat risk)"
+      ],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "khejri_leaves",
+      "name_en": "Khejri leaves (Prosopis cineraria)",
+      "name_hi": "लूंग (खेजड़ी पत्ती)",
+      "local_names": [
+        "loong",
+        "loong"
+      ],
+      "category": "tree_leaves",
+      "roles": [
+        "protein",
+        "fibre"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 12.0,
+          "min": 11.0,
+          "max": 14.0
+        },
+        "tdn_pct": {
+          "typ": 40,
+          "min": 38,
+          "max": 45
+        },
+        "ndf_pct": {
+          "typ": 50,
+          "min": 45,
+          "max": 55
+        },
+        "ca_pct": 1.92,
+        "p_pct": 0.18
+      },
+      "limits": {
+        "max_pct_dm": 30
+      },
+      "cautions": [
+        "Contains about 8-10% tannins: not the whole diet",
+        "Tree leaves together: max 30% of total DM"
+      ],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "cited",
+        "refs": [
+          "ICAR Indian Farming 70(07), 2020: ~12% CP, 8-10% tannin",
+          "ICAR Indian Farming (western Rajasthan fodder trees): 11-13% CP, Ca 1.92%, P 0.18%, TDN 40%",
+          "Feedipedia node 261: ~14% CP"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "jharber_leaves",
+      "name_en": "Jhar-ber leaves (Ziziphus nummularia)",
+      "name_hi": "पाला (झड़बेर पत्ती)",
+      "local_names": [
+        "pala"
+      ],
+      "category": "tree_leaves",
+      "roles": [
+        "protein",
+        "fibre"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 13.0,
+          "min": 12.0,
+          "max": 18.6
+        },
+        "tdn_pct": {
+          "typ": 45,
+          "min": 40,
+          "max": 50
+        },
+        "ndf_pct": {
+          "typ": 45,
+          "min": 40,
+          "max": 52
+        },
+        "ca_pct": 1.5,
+        "p_pct": 0.15
+      },
+      "limits": {
+        "max_pct_dm": 30
+      },
+      "cautions": [
+        "High CP but low digestibility (~36%)",
+        "Tree leaves together: max 30% of total DM"
+      ],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "cited",
+        "refs": [
+          "NDDB dairyknowledge.in node 758: CP 18.6%, digestibility 36%",
+          "TDN/NDF/Ca/P: literature_typical (verify)"
+        ]
+      },
+      "confidence": "low",
+      "optimise": true
+    },
+    {
+      "id": "ardu_leaves",
+      "name_en": "Ardu leaves (Ailanthus excelsa)",
+      "name_hi": "अरडू पत्ती",
+      "local_names": [
+        "arru",
+        "adusa"
+      ],
+      "category": "tree_leaves",
+      "roles": [
+        "protein"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 21.8,
+          "min": 18.0,
+          "max": 22.0
+        },
+        "tdn_pct": {
+          "typ": 60,
+          "min": 55,
+          "max": 65
+        },
+        "ndf_pct": {
+          "typ": 35,
+          "min": 30,
+          "max": 40
+        },
+        "ca_pct": 2.0,
+        "p_pct": 0.2
+      },
+      "limits": {
+        "max_pct_dm": 20
+      },
+      "cautions": [
+        "Traditionally a goat/sheep fodder: use small amounts for cattle",
+        "Tree leaves together: max 30% of total DM"
+      ],
+      "visual_quality_flags": [
+        "white/grey/black patches (mould)",
+        "bleached grey colour (rain-weathered)",
+        "musty smell or dust",
+        "plastic or foreign matter"
+      ],
+      "source": {
+        "type": "cited",
+        "refs": [
+          "ICAR Indian Farming 70(07), 2020: 21.8% CP",
+          "TDN/NDF/Ca/P: literature_typical (verify)"
+        ]
+      },
+      "confidence": "low",
+      "optimise": true
+    },
+    {
+      "id": "bajra_grain",
+      "name_en": "Pearl millet grain",
+      "name_hi": "बाजरा दाना",
+      "local_names": [
+        "bajra"
+      ],
+      "category": "energy_concentrate",
+      "roles": [
+        "energy"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 11.0,
+          "min": 10.0,
+          "max": 13.0
+        },
+        "tdn_pct": {
+          "typ": 75,
+          "min": 70,
+          "max": 80
+        },
+        "ndf_pct": {
+          "typ": 15,
+          "min": 12,
+          "max": 20
+        },
+        "ca_pct": 0.05,
+        "p_pct": 0.35
+      },
+      "limits": {
+        "max_kg_asfed": 3.5
+      },
+      "cautions": [
+        "Crush or soak before feeding",
+        "Reject damp, musty or discoloured grain (mould/aflatoxin risk); dark, irregular bodies may be ergot"
+      ],
+      "visual_quality_flags": [
+        "dark/grey/green fuzzy spots (mould)",
+        "musty smell",
+        "clumping or warmth in the bag (damp)",
+        "holes or powder (insects)",
+        "dark, irregular oversized bodies in bajra (ergot)",
+        "stones/soil/husk"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "jowar_grain",
+      "name_en": "Sorghum grain",
+      "name_hi": "ज्वार दाना",
+      "local_names": [
+        "jowar"
+      ],
+      "category": "energy_concentrate",
+      "roles": [
+        "energy"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 10.0,
+          "min": 9.0,
+          "max": 12.0
+        },
+        "tdn_pct": {
+          "typ": 73,
+          "min": 70,
+          "max": 78
+        },
+        "ndf_pct": {
+          "typ": 15,
+          "min": 12,
+          "max": 20
+        },
+        "ca_pct": 0.05,
+        "p_pct": 0.3
+      },
+      "limits": {
+        "max_kg_asfed": 3.5
+      },
+      "cautions": [
+        "Crush before feeding"
+      ],
+      "visual_quality_flags": [
+        "dark/grey/green fuzzy spots (mould)",
+        "musty smell",
+        "clumping or warmth in the bag (damp)",
+        "holes or powder (insects)",
+        "dark, irregular oversized bodies in bajra (ergot)",
+        "stones/soil/husk"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "barley_grain",
+      "name_en": "Barley grain",
+      "name_hi": "जौ",
+      "local_names": [
+        "jau"
+      ],
+      "category": "energy_concentrate",
+      "roles": [
+        "energy"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 11.0,
+          "min": 10.0,
+          "max": 12.5
+        },
+        "tdn_pct": {
+          "typ": 76,
+          "min": 72,
+          "max": 80
+        },
+        "ndf_pct": {
+          "typ": 20,
+          "min": 17,
+          "max": 24
+        },
+        "ca_pct": 0.06,
+        "p_pct": 0.38
+      },
+      "limits": {
+        "max_kg_asfed": 3.0
+      },
+      "cautions": [
+        "Crush before feeding"
+      ],
+      "visual_quality_flags": [
+        "dark/grey/green fuzzy spots (mould)",
+        "musty smell",
+        "clumping or warmth in the bag (damp)",
+        "holes or powder (insects)",
+        "dark, irregular oversized bodies in bajra (ergot)",
+        "stones/soil/husk"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "maize_grain",
+      "name_en": "Maize grain",
+      "name_hi": "मक्का",
+      "local_names": [
+        "makka"
+      ],
+      "category": "energy_concentrate",
+      "roles": [
+        "energy"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 9.0,
+          "min": 8.0,
+          "max": 10.0
+        },
+        "tdn_pct": {
+          "typ": 80,
+          "min": 77,
+          "max": 85
+        },
+        "ndf_pct": {
+          "typ": 12,
+          "min": 9,
+          "max": 15
+        },
+        "ca_pct": 0.03,
+        "p_pct": 0.3
+      },
+      "limits": {
+        "max_kg_asfed": 3.0
+      },
+      "cautions": [
+        "Check for mould (aflatoxin risk)"
+      ],
+      "visual_quality_flags": [
+        "dark/grey/green fuzzy spots (mould)",
+        "musty smell",
+        "clumping or warmth in the bag (damp)",
+        "holes or powder (insects)",
+        "dark, irregular oversized bodies in bajra (ergot)",
+        "stones/soil/husk"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "wheat_bran",
+      "name_en": "Wheat bran",
+      "name_hi": "गेहूं चोकर",
+      "local_names": [
+        "chokar"
+      ],
+      "category": "energy_concentrate",
+      "roles": [
+        "energy",
+        "protein"
+      ],
+      "dm_pct": 89,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 15.0,
+          "min": 14.0,
+          "max": 17.0
+        },
+        "tdn_pct": {
+          "typ": 65,
+          "min": 62,
+          "max": 70
+        },
+        "ndf_pct": {
+          "typ": 45,
+          "min": 40,
+          "max": 50
+        },
+        "ca_pct": 0.12,
+        "p_pct": 1.1
+      },
+      "limits": {
+        "max_kg_asfed": 3.0
+      },
+      "cautions": [
+        "High P, low Ca: balance with mineral mixture"
+      ],
+      "visual_quality_flags": [
+        "dark/grey/green fuzzy spots (mould)",
+        "musty smell",
+        "clumping or warmth in the bag (damp)",
+        "holes or powder (insects)",
+        "dark, irregular oversized bodies in bajra (ergot)",
+        "stones/soil/husk"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "moth_grain",
+      "name_en": "Moth bean grain",
+      "name_hi": "मोठ दाना",
+      "local_names": [
+        "moth"
+      ],
+      "category": "protein_concentrate",
+      "roles": [
+        "protein",
+        "energy"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 23.0,
+          "min": 22.0,
+          "max": 25.0
+        },
+        "tdn_pct": {
+          "typ": 75,
+          "min": 70,
+          "max": 78
+        },
+        "ndf_pct": {
+          "typ": 18,
+          "min": 14,
+          "max": 22
+        },
+        "ca_pct": 0.15,
+        "p_pct": 0.4
+      },
+      "limits": {
+        "max_kg_asfed": 1.0
+      },
+      "cautions": [
+        "A human-food pulse: usually better sold than fed",
+        "Feed only broken/damaged grain, soaked or cooked (anti-nutritional factors)"
+      ],
+      "visual_quality_flags": [
+        "musty smell",
+        "greenish or dark patches",
+        "rancid smell",
+        "lumps that crumble wet"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "pulse_chuni",
+      "name_en": "Pulse mill by-product (moth/moong chuni)",
+      "name_hi": "दाल चूनी",
+      "local_names": [
+        "chuni"
+      ],
+      "category": "protein_concentrate",
+      "roles": [
+        "protein"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 17.0,
+          "min": 14.0,
+          "max": 20.0
+        },
+        "tdn_pct": {
+          "typ": 65,
+          "min": 60,
+          "max": 70
+        },
+        "ndf_pct": {
+          "typ": 35,
+          "min": 30,
+          "max": 42
+        },
+        "ca_pct": 0.4,
+        "p_pct": 0.4
+      },
+      "limits": {
+        "max_kg_asfed": 2.0
+      },
+      "cautions": [
+        "Quality varies by mill and batch"
+      ],
+      "visual_quality_flags": [
+        "musty smell",
+        "greenish or dark patches",
+        "rancid smell",
+        "lumps that crumble wet"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "low",
+      "optimise": true
+    },
+    {
+      "id": "mustard_cake",
+      "name_en": "Mustard cake (expeller)",
+      "name_hi": "सरसों खल",
+      "local_names": [
+        "sarson khal"
+      ],
+      "category": "protein_concentrate",
+      "roles": [
+        "protein",
+        "energy"
+      ],
+      "dm_pct": 92,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 35.0,
+          "min": 32.0,
+          "max": 38.0
+        },
+        "tdn_pct": {
+          "typ": 70,
+          "min": 66,
+          "max": 74
+        },
+        "ndf_pct": {
+          "typ": 28,
+          "min": 24,
+          "max": 32
+        },
+        "ca_pct": 0.6,
+        "p_pct": 1.0
+      },
+      "limits": {
+        "max_kg_asfed": 2.0
+      },
+      "cautions": [
+        "Contains glucosinolates: keep within limit"
+      ],
+      "visual_quality_flags": [
+        "musty smell",
+        "greenish or dark patches",
+        "rancid smell",
+        "lumps that crumble wet"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "cottonseed_cake",
+      "name_en": "Cottonseed cake (undecorticated)",
+      "name_hi": "बिनौला खल",
+      "local_names": [
+        "binola khal"
+      ],
+      "category": "protein_concentrate",
+      "roles": [
+        "protein",
+        "energy"
+      ],
+      "dm_pct": 92,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 23.0,
+          "min": 20.0,
+          "max": 26.0
+        },
+        "tdn_pct": {
+          "typ": 68,
+          "min": 64,
+          "max": 72
+        },
+        "ndf_pct": {
+          "typ": 40,
+          "min": 35,
+          "max": 46
+        },
+        "ca_pct": 0.2,
+        "p_pct": 0.8
+      },
+      "limits": {
+        "max_kg_asfed": 2.5
+      },
+      "cautions": [
+        "Gossypol: keep within limit; avoid for young calves"
+      ],
+      "visual_quality_flags": [
+        "musty smell",
+        "greenish or dark patches",
+        "rancid smell",
+        "lumps that crumble wet"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "groundnut_cake",
+      "name_en": "Groundnut cake",
+      "name_hi": "मूंगफली खल",
+      "local_names": [
+        "mungfali khal"
+      ],
+      "category": "protein_concentrate",
+      "roles": [
+        "protein",
+        "energy"
+      ],
+      "dm_pct": 92,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 45.0,
+          "min": 40.0,
+          "max": 48.0
+        },
+        "tdn_pct": {
+          "typ": 75,
+          "min": 72,
+          "max": 78
+        },
+        "ndf_pct": {
+          "typ": 20,
+          "min": 15,
+          "max": 25
+        },
+        "ca_pct": 0.2,
+        "p_pct": 0.6
+      },
+      "limits": {
+        "max_kg_asfed": 1.5
+      },
+      "cautions": [
+        "High aflatoxin risk if stored damp: buy fresh, reject musty cake"
+      ],
+      "visual_quality_flags": [
+        "musty smell",
+        "greenish or dark patches",
+        "rancid smell",
+        "lumps that crumble wet"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "guar_churi",
+      "name_en": "Guar meal (churi)",
+      "name_hi": "ग्वार चूरी",
+      "local_names": [
+        "guar churi",
+        "guar meal"
+      ],
+      "category": "protein_concentrate",
+      "roles": [
+        "protein"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 40.0,
+          "min": 35.0,
+          "max": 45.0
+        },
+        "tdn_pct": {
+          "typ": 70,
+          "min": 65,
+          "max": 74
+        },
+        "ndf_pct": {
+          "typ": 25,
+          "min": 18,
+          "max": 30
+        },
+        "ca_pct": 0.3,
+        "p_pct": 0.5
+      },
+      "limits": {
+        "max_pct_dm": 10
+      },
+      "cautions": [
+        "Anti-nutritional factors and residual gum: may need processing; poor palatability at high levels",
+        "Keep within 5-12% of ruminant diet"
+      ],
+      "visual_quality_flags": [
+        "musty smell",
+        "greenish or dark patches",
+        "rancid smell",
+        "lumps that crumble wet"
+      ],
+      "source": {
+        "type": "cited",
+        "refs": [
+          "Feedipedia node 311: ~40-45% CP in DM; antinutritional factors",
+          "Supplier listing (IndiaMart): ruminant dosage 5-12%",
+          "TDN/NDF/Ca/P: literature_typical (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "guar_korma",
+      "name_en": "Guar meal, high protein (korma)",
+      "name_hi": "ग्वार कोरमा",
+      "local_names": [
+        "korma"
+      ],
+      "category": "protein_concentrate",
+      "roles": [
+        "protein"
+      ],
+      "dm_pct": 92,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 47.0,
+          "min": 42.0,
+          "max": 55.0
+        },
+        "tdn_pct": {
+          "typ": 72,
+          "min": 68,
+          "max": 76
+        },
+        "ndf_pct": {
+          "typ": 18,
+          "min": 12,
+          "max": 25
+        },
+        "ca_pct": 0.3,
+        "p_pct": 0.55
+      },
+      "limits": {
+        "max_pct_dm": 10
+      },
+      "cautions": [
+        "Same cautions as guar churi",
+        "Supplier protein claims vary widely (42-60%): use the bag label"
+      ],
+      "visual_quality_flags": [
+        "musty smell",
+        "greenish or dark patches",
+        "rancid smell",
+        "lumps that crumble wet"
+      ],
+      "source": {
+        "type": "cited",
+        "refs": [
+          "Feedipedia node 311: korma = high-protein guar meal",
+          "Supplier listings 42-58% CP",
+          "TDN/NDF/Ca/P: literature_typical (verify)"
+        ]
+      },
+      "confidence": "low",
+      "optimise": true
+    },
+    {
+      "id": "taramira_cake",
+      "name_en": "Taramira cake (Eruca sativa)",
+      "name_hi": "तारामीरा खल",
+      "local_names": [
+        "taramira khal"
+      ],
+      "category": "protein_concentrate",
+      "roles": [
+        "protein"
+      ],
+      "dm_pct": 92,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 32.0,
+          "min": 28.0,
+          "max": 35.0
+        },
+        "tdn_pct": {
+          "typ": 65,
+          "min": 60,
+          "max": 70
+        },
+        "ndf_pct": {
+          "typ": 30,
+          "min": 25,
+          "max": 35
+        },
+        "ca_pct": 0.6,
+        "p_pct": 0.9
+      },
+      "limits": {
+        "max_kg_asfed": 1.0
+      },
+      "cautions": [
+        "Glucosinolates and pungency: small amounts only"
+      ],
+      "visual_quality_flags": [
+        "musty smell",
+        "greenish or dark patches",
+        "rancid smell",
+        "lumps that crumble wet"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "low",
+      "optimise": true
+    },
+    {
+      "id": "compound_feed_bis2",
+      "name_en": "Compound cattle feed (BIS Type II)",
+      "name_hi": "पशु आहार (दाना)",
+      "local_names": [
+        "pashu aahar",
+        "dana"
+      ],
+      "category": "protein_concentrate",
+      "roles": [
+        "protein",
+        "energy"
+      ],
+      "dm_pct": 90,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 20.0,
+          "min": 18.0,
+          "max": 22.0
+        },
+        "tdn_pct": {
+          "typ": 65,
+          "min": 62,
+          "max": 70
+        },
+        "ndf_pct": {
+          "typ": 30,
+          "min": 25,
+          "max": 35
+        },
+        "ca_pct": 0.8,
+        "p_pct": 0.5
+      },
+      "limits": {
+        "max_kg_asfed": null
+      },
+      "cautions": [
+        "Use values printed on the bag when available"
+      ],
+      "visual_quality_flags": [
+        "musty smell",
+        "greenish or dark patches",
+        "rancid smell",
+        "lumps that crumble wet"
+      ],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "BIS 2052 cattle feed Type II (approx.: verify against bag label)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": true
+    },
+    {
+      "id": "mineral_mixture",
+      "name_en": "Area-specific mineral mixture",
+      "name_hi": "खनिज मिश्रण",
+      "local_names": [
+        "mineral mixture"
+      ],
+      "category": "supplement",
+      "roles": [
+        "minerals"
+      ],
+      "dm_pct": 95,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tdn_pct": {
+          "typ": 0,
+          "min": 0,
+          "max": 0
+        },
+        "ndf_pct": {
+          "typ": 0,
+          "min": 0,
+          "max": 0
+        },
+        "ca_pct": 20.0,
+        "p_pct": 10.0
+      },
+      "limits": {
+        "fixed_g_per_day": "50 + 10 per litre of milk above 5 L (cap 120)"
+      },
+      "cautions": [
+        "Use a BIS-certified, area-specific mixture"
+      ],
+      "visual_quality_flags": [],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "medium",
+      "optimise": false
+    },
+    {
+      "id": "salt",
+      "name_en": "Common salt",
+      "name_hi": "नमक",
+      "local_names": [
+        "namak"
+      ],
+      "category": "supplement",
+      "roles": [
+        "sodium"
+      ],
+      "dm_pct": 99,
+      "nutrients_dm_basis": {
+        "cp_pct": {
+          "typ": 0,
+          "min": 0,
+          "max": 0
+        },
+        "tdn_pct": {
+          "typ": 0,
+          "min": 0,
+          "max": 0
+        },
+        "ndf_pct": {
+          "typ": 0,
+          "min": 0,
+          "max": 0
+        },
+        "ca_pct": 0.0,
+        "p_pct": 0.0
+      },
+      "limits": {
+        "fixed_g_per_day": 30
+      },
+      "cautions": [],
+      "visual_quality_flags": [],
+      "source": {
+        "type": "literature_typical",
+        "refs": [
+          "ICAR feed composition tables (verify)",
+          "Feedipedia (verify)"
+        ]
+      },
+      "confidence": "high",
+      "optimise": false
+    }
+  ]
+}

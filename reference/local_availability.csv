@@ -1,0 +1,37 @@
+﻿id,name_en,Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec,western_arid,north_irrigated,east_semi_arid,central_south,storable,notes
+bajra_stover,Pearl millet stover,Y,Y,Y,Y,Y,Y,,,,Y,Y,Y,high,medium,high,medium,yes,Harvest Sep-Nov; stacked and fed through the year; scarce and costly by May-Jul
+jowar_stover,Sorghum stover,Y,Y,Y,Y,Y,,,,,Y,Y,Y,low,low,medium,high,yes,
+wheat_straw,Wheat straw,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,medium,high,high,high,yes,Harvest Mar-Apr; traded across the state
+wheat_straw_urea_treated,Urea-treated wheat straw (4% urea),Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,medium,high,high,high,yes,Prepared on farm from wheat straw
+gram_straw,Chickpea straw,,,,Y,Y,Y,Y,Y,Y,,,,low,medium,medium,medium,yes,"Rabi residue, harvest Mar-Apr"
+barley_straw,Barley straw,,,,Y,Y,Y,Y,Y,,,,,low,medium,medium,low,yes,
+moth_haulm,Moth bean haulm,Y,Y,Y,Y,Y,,,,,Y,Y,Y,high,low,low,low,yes,"Kharif residue, valued and stored"
+moong_haulm,Green gram haulm,Y,Y,Y,Y,,,,,,Y,Y,Y,high,low,medium,medium,yes,
+groundnut_haulm,Groundnut haulm,Y,Y,Y,Y,,,,,,Y,Y,Y,medium,high,low,low,yes,Bikaner belt; sells at a premium
+guar_straw,Cluster bean straw,Y,Y,Y,,,,,,,Y,Y,Y,high,medium,low,low,yes,
+sewan_grass_hay,Sewan grass hay (Lasiurus sindicus),Y,Y,Y,,,,,Y,Y,Y,Y,Y,medium,not available,not available,not available,yes,Rangeland grass of Jaisalmer/Barmer/Bikaner
+dhaman_grass_hay,Dhaman/anjan grass hay (Cenchrus),Y,Y,,,,,,Y,Y,Y,Y,Y,medium,low,low,medium,yes,
+bajra_green,Green pearl millet fodder,,,,,,,Y,Y,Y,,,,medium,medium,medium,medium,no,Monsoon only
+jowar_green,Green sorghum fodder,,,,,,,Y,Y,Y,Y,,,low,medium,medium,high,no,
+cowpea_green,Green cowpea fodder,,,,,,,Y,Y,Y,,,,low,medium,low,medium,no,
+guar_green,Green cluster bean fodder,,,,,,,,Y,Y,,,,medium,medium,low,low,no,
+lucerne_green,Lucerne (green),Y,Y,Y,Y,,,,,,,Y,Y,low,medium,medium,low,no,Needs irrigation
+khejri_leaves,Khejri leaves (Prosopis cineraria),Y,Y,Y,Y,Y,Y,,,,,Y,Y,high,medium,medium,low,yes,Lopped in winter and sun-dried for dry-season feeding (Feedipedia); key lean-season fodder
+jharber_leaves,Jhar-ber leaves (Ziziphus nummularia),Y,Y,Y,Y,Y,Y,,,,,Y,Y,high,low,medium,medium,yes,Dried 'pala' collected and stored for the lean period
+ardu_leaves,Ardu leaves (Ailanthus excelsa),Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,medium,low,medium,medium,no,Lopped green as needed
+bajra_grain,Pearl millet grain,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,high,medium,high,medium,yes,Own stock after Sep-Nov harvest; mandis year-round
+jowar_grain,Sorghum grain,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,low,low,medium,high,yes,
+barley_grain,Barley grain,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,medium,high,high,medium,yes,
+maize_grain,Maize grain,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,low,low,low,high,yes,
+wheat_bran,Wheat bran,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,medium,high,high,high,yes,From flour mills
+moth_grain,Moth bean grain,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,high,low,low,low,yes,Mostly sold as a pulse
+pulse_chuni,Pulse mill by-product (moth/moong chuni),Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,medium,medium,medium,medium,yes,"Near dal mills (Bikaner, Jodhpur, Jaipur)"
+mustard_cake,Mustard cake (expeller),Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,medium,high,high,medium,yes,Rajasthan is a major mustard state
+cottonseed_cake,Cottonseed cake (undecorticated),Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,low,high,low,medium,yes,Ganganagar/Hanumangarh cotton belt
+groundnut_cake,Groundnut cake,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,medium,medium,low,low,yes,
+guar_churi,Guar meal (churi),Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,high,medium,medium,low,yes,"Guar gum factories, esp. Jodhpur"
+guar_korma,"Guar meal, high protein (korma)",Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,high,medium,medium,low,yes,"Guar gum factories, esp. Jodhpur"
+taramira_cake,Taramira cake (Eruca sativa),Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,medium,medium,low,low,yes,
+compound_feed_bis2,Compound cattle feed (BIS Type II),Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,medium,high,high,high,yes,"Dairy cooperative outlets (e.g. Saras), private brands"
+mineral_mixture,Area-specific mineral mixture,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,medium,high,high,high,yes,Cooperative and vet outlets
+salt,Common salt,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,high,high,high,high,yes,

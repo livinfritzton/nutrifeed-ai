@@ -1,0 +1,895 @@
+{
+  "version": "0.1.0",
+  "as_of": "2026-12-04",
+  "source": {
+    "type": "literature_typical",
+    "refs": [
+      "Crop calendars of Rajasthan (kharif harvest Sep-Nov, rabi harvest Mar-Apr)",
+      "ICAR Indian Farming articles on western Rajasthan fodder trees",
+      "Feedipedia node 261 (khejri lopping)"
+    ]
+  },
+  "confidence": "low-medium: regional levels are expert estimates; validate with farmer interviews",
+  "seasons": {
+    "kharif_harvest": [
+      "Sep",
+      "Oct",
+      "Nov"
+    ],
+    "rabi_harvest": [
+      "Mar",
+      "Apr"
+    ],
+    "monsoon_green": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "lean_season": [
+      "Apr",
+      "May",
+      "Jun"
+    ]
+  },
+  "regions": [
+    {
+      "id": "western_arid",
+      "name": "Western arid (Thar)",
+      "districts": [
+        "Barmer",
+        "Jaisalmer",
+        "Bikaner",
+        "Jodhpur",
+        "Churu",
+        "Nagaur",
+        "Phalodi",
+        "Balotra"
+      ],
+      "rainfall_mm": "150-400",
+      "notes": "Rainfed bajra, moth, guar, moong; khejri and ber trees; sewan grass; severe lean season Apr-Jun"
+    },
+    {
+      "id": "north_irrigated",
+      "name": "North-west irrigated (canal)",
+      "districts": [
+        "Sri Ganganagar",
+        "Hanumangarh",
+        "Anupgarh"
+      ],
+      "rainfall_mm": "200-350 + canal irrigation",
+      "notes": "Wheat, mustard, cotton (cottonseed cake), guar, groundnut; green fodder more available"
+    },
+    {
+      "id": "east_semi_arid",
+      "name": "East / north-east semi-arid",
+      "districts": [
+        "Jaipur",
+        "Alwar",
+        "Bharatpur",
+        "Dausa",
+        "Sikar",
+        "Jhunjhunu",
+        "Tonk"
+      ],
+      "rainfall_mm": "500-700",
+      "notes": "Bajra, mustard, wheat, barley, gram; more buffalo; active bajra mandis"
+    },
+    {
+      "id": "central_south",
+      "name": "Central / south",
+      "districts": [
+        "Ajmer",
+        "Bhilwara",
+        "Pali",
+        "Jalore",
+        "Sirohi",
+        "Udaipur"
+      ],
+      "rainfall_mm": "400-800",
+      "notes": "Maize, jowar, wheat, mustard; tree fodders and grazing"
+    }
+  ],
+  "ingredients": [
+    {
+      "id": "bajra_stover",
+      "months_available": [
+        "Oct",
+        "Nov",
+        "Dec",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun"
+      ],
+      "level_by_region": {
+        "western_arid": "high",
+        "north_irrigated": "medium",
+        "east_semi_arid": "high",
+        "central_south": "medium"
+      },
+      "storable": true,
+      "notes": "Harvest Sep-Nov; stacked and fed through the year; scarce and costly by May-Jul"
+    },
+    {
+      "id": "jowar_stover",
+      "months_available": [
+        "Oct",
+        "Nov",
+        "Dec",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "level_by_region": {
+        "western_arid": "low",
+        "north_irrigated": "low",
+        "east_semi_arid": "medium",
+        "central_south": "high"
+      },
+      "storable": true,
+      "notes": ""
+    },
+    {
+      "id": "wheat_straw",
+      "months_available": [
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec",
+        "Jan",
+        "Feb",
+        "Mar"
+      ],
+      "level_by_region": {
+        "western_arid": "medium",
+        "north_irrigated": "high",
+        "east_semi_arid": "high",
+        "central_south": "high"
+      },
+      "storable": true,
+      "notes": "Harvest Mar-Apr; traded across the state"
+    },
+    {
+      "id": "wheat_straw_urea_treated",
+      "months_available": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "level_by_region": {
+        "western_arid": "medium",
+        "north_irrigated": "high",
+        "east_semi_arid": "high",
+        "central_south": "high"
+      },
+      "storable": true,
+      "notes": "Prepared on farm from wheat straw"
+    },
+    {
+      "id": "gram_straw",
+      "months_available": [
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep"
+      ],
+      "level_by_region": {
+        "western_arid": "low",
+        "north_irrigated": "medium",
+        "east_semi_arid": "medium",
+        "central_south": "medium"
+      },
+      "storable": true,
+      "notes": "Rabi residue, harvest Mar-Apr"
+    },
+    {
+      "id": "barley_straw",
+      "months_available": [
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug"
+      ],
+      "level_by_region": {
+        "western_arid": "low",
+        "north_irrigated": "medium",
+        "east_semi_arid": "medium",
+        "central_south": "low"
+      },
+      "storable": true,
+      "notes": ""
+    },
+    {
+      "id": "moth_haulm",
+      "months_available": [
+        "Oct",
+        "Nov",
+        "Dec",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "level_by_region": {
+        "western_arid": "high",
+        "north_irrigated": "low",
+        "east_semi_arid": "low",
+        "central_south": "low"
+      },
+      "storable": true,
+      "notes": "Kharif residue, valued and stored"
+    },
+    {
+      "id": "moong_haulm",
+      "months_available": [
+        "Oct",
+        "Nov",
+        "Dec",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr"
+      ],
+      "level_by_region": {
+        "western_arid": "high",
+        "north_irrigated": "low",
+        "east_semi_arid": "medium",
+        "central_south": "medium"
+      },
+      "storable": true,
+      "notes": ""
+    },
+    {
+      "id": "groundnut_haulm",
+      "months_available": [
+        "Oct",
+        "Nov",
+        "Dec",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr"
+      ],
+      "level_by_region": {
+        "western_arid": "medium",
+        "north_irrigated": "high",
+        "east_semi_arid": "low",
+        "central_south": "low"
+      },
+      "storable": true,
+      "notes": "Bikaner belt; sells at a premium"
+    },
+    {
+      "id": "guar_straw",
+      "months_available": [
+        "Oct",
+        "Nov",
+        "Dec",
+        "Jan",
+        "Feb",
+        "Mar"
+      ],
+      "level_by_region": {
+        "western_arid": "high",
+        "north_irrigated": "medium",
+        "east_semi_arid": "low",
+        "central_south": "low"
+      },
+      "storable": true,
+      "notes": ""
+    },
+    {
+      "id": "sewan_grass_hay",
+      "months_available": [
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec",
+        "Jan",
+        "Feb",
+        "Mar"
+      ],
+      "level_by_region": {
+        "western_arid": "medium",
+        "north_irrigated": "not available",
+        "east_semi_arid": "not available",
+        "central_south": "not available"
+      },
+      "storable": true,
+      "notes": "Rangeland grass of Jaisalmer/Barmer/Bikaner"
+    },
+    {
+      "id": "dhaman_grass_hay",
+      "months_available": [
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec",
+        "Jan",
+        "Feb"
+      ],
+      "level_by_region": {
+        "western_arid": "medium",
+        "north_irrigated": "low",
+        "east_semi_arid": "low",
+        "central_south": "medium"
+      },
+      "storable": true,
+      "notes": ""
+    },
+    {
+      "id": "bajra_green",
+      "months_available": [
+        "Jul",
+        "Aug",
+        "Sep"
+      ],
+      "level_by_region": {
+        "western_arid": "medium",
+        "north_irrigated": "medium",
+        "east_semi_arid": "medium",
+        "central_south": "medium"
+      },
+      "storable": false,
+      "notes": "Monsoon only"
+    },
+    {
+      "id": "jowar_green",
+      "months_available": [
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct"
+      ],
+      "level_by_region": {
+        "western_arid": "low",
+        "north_irrigated": "medium",
+        "east_semi_arid": "medium",
+        "central_south": "high"
+      },
+      "storable": false,
+      "notes": ""
+    },
+    {
+      "id": "cowpea_green",
+      "months_available": [
+        "Jul",
+        "Aug",
+        "Sep"
+      ],
+      "level_by_region": {
+        "western_arid": "low",
+        "north_irrigated": "medium",
+        "east_semi_arid": "low",
+        "central_south": "medium"
+      },
+      "storable": false,
+      "notes": ""
+    },
+    {
+      "id": "guar_green",
+      "months_available": [
+        "Aug",
+        "Sep"
+      ],
+      "level_by_region": {
+        "western_arid": "medium",
+        "north_irrigated": "medium",
+        "east_semi_arid": "low",
+        "central_south": "low"
+      },
+      "storable": false,
+      "notes": ""
+    },
+    {
+      "id": "lucerne_green",
+      "months_available": [
+        "Nov",
+        "Dec",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr"
+      ],
+      "level_by_region": {
+        "western_arid": "low",
+        "north_irrigated": "medium",
+        "east_semi_arid": "medium",
+        "central_south": "low"
+      },
+      "storable": false,
+      "notes": "Needs irrigation"
+    },
+    {
+      "id": "khejri_leaves",
+      "months_available": [
+        "Nov",
+        "Dec",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun"
+      ],
+      "level_by_region": {
+        "western_arid": "high",
+        "north_irrigated": "medium",
+        "east_semi_arid": "medium",
+        "central_south": "low"
+      },
+      "storable": true,
+      "notes": "Lopped in winter and sun-dried for dry-season feeding (Feedipedia); key lean-season fodder"
+    },
+    {
+      "id": "jharber_leaves",
+      "months_available": [
+        "Nov",
+        "Dec",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun"
+      ],
+      "level_by_region": {
+        "western_arid": "high",
+        "north_irrigated": "low",
+        "east_semi_arid": "medium",
+        "central_south": "medium"
+      },
+      "storable": true,
+      "notes": "Dried 'pala' collected and stored for the lean period"
+    },
+    {
+      "id": "ardu_leaves",
+      "months_available": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "level_by_region": {
+        "western_arid": "medium",
+        "north_irrigated": "low",
+        "east_semi_arid": "medium",
+        "central_south": "medium"
+      },
+      "storable": false,
+      "notes": "Lopped green as needed"
+    },
+    {
+      "id": "bajra_grain",
+      "months_available": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "level_by_region": {
+        "western_arid": "high",
+        "north_irrigated": "medium",
+        "east_semi_arid": "high",
+        "central_south": "medium"
+      },
+      "storable": true,
+      "notes": "Own stock after Sep-Nov harvest; mandis year-round"
+    },
+    {
+      "id": "jowar_grain",
+      "months_available": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "level_by_region": {
+        "western_arid": "low",
+        "north_irrigated": "low",
+        "east_semi_arid": "medium",
+        "central_south": "high"
+      },
+      "storable": true,
+      "notes": ""
+    },
+    {
+      "id": "barley_grain",
+      "months_available": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "level_by_region": {
+        "western_arid": "medium",
+        "north_irrigated": "high",
+        "east_semi_arid": "high",
+        "central_south": "medium"
+      },
+      "storable": true,
+      "notes": ""
+    },
+    {
+      "id": "maize_grain",
+      "months_available": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "level_by_region": {
+        "western_arid": "low",
+        "north_irrigated": "low",
+        "east_semi_arid": "low",
+        "central_south": "high"
+      },
+      "storable": true,
+      "notes": ""
+    },
+    {
+      "id": "wheat_bran",
+      "months_available": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "level_by_region": {
+        "western_arid": "medium",
+        "north_irrigated": "high",
+        "east_semi_arid": "high",
+        "central_south": "high"
+      },
+      "storable": true,
+      "notes": "From flour mills"
+    },
+    {
+      "id": "moth_grain",
+      "months_available": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "level_by_region": {
+        "western_arid": "high",
+        "north_irrigated": "low",
+        "east_semi_arid": "low",
+        "central_south": "low"
+      },
+      "storable": true,
+      "notes": "Mostly sold as a pulse"
+    },
+    {
+      "id": "pulse_chuni",
+      "months_available": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "level_by_region": {
+        "western_arid": "medium",
+        "north_irrigated": "medium",
+        "east_semi_arid": "medium",
+        "central_south": "medium"
+      },
+      "storable": true,
+      "notes": "Near dal mills (Bikaner, Jodhpur, Jaipur)"
+    },
+    {
+      "id": "mustard_cake",
+      "months_available": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "level_by_region": {
+        "western_arid": "medium",
+        "north_irrigated": "high",
+        "east_semi_arid": "high",
+        "central_south": "medium"
+      },
+      "storable": true,
+      "notes": "Rajasthan is a major mustard state"
+    },
+    {
+      "id": "cottonseed_cake",
+      "months_available": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "level_by_region": {
+        "western_arid": "low",
+        "north_irrigated": "high",
+        "east_semi_arid": "low",
+        "central_south": "medium"
+      },
+      "storable": true,
+      "notes": "Ganganagar/Hanumangarh cotton belt"
+    },
+    {
+      "id": "groundnut_cake",
+      "months_available": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "level_by_region": {
+        "western_arid": "medium",
+        "north_irrigated": "medium",
+        "east_semi_arid": "low",
+        "central_south": "low"
+      },
+      "storable": true,
+      "notes": ""
+    },
+    {
+      "id": "guar_churi",
+      "months_available": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "level_by_region": {
+        "western_arid": "high",
+        "north_irrigated": "medium",
+        "east_semi_arid": "medium",
+        "central_south": "low"
+      },
+      "storable": true,
+      "notes": "Guar gum factories, esp. Jodhpur"
+    },
+    {
+      "id": "guar_korma",
+      "months_available": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "level_by_region": {
+        "western_arid": "high",
+        "north_irrigated": "medium",
+        "east_semi_arid": "medium",
+        "central_south": "low"
+      },
+      "storable": true,
+      "notes": "Guar gum factories, esp. Jodhpur"
+    },
+    {
+      "id": "taramira_cake",
+      "months_available": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "level_by_region": {
+        "western_arid": "medium",
+        "north_irrigated": "medium",
+        "east_semi_arid": "low",
+        "central_south": "low"
+      },
+      "storable": true,
+      "notes": ""
+    },
+    {
+      "id": "compound_feed_bis2",
+      "months_available": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "level_by_region": {
+        "western_arid": "medium",
+        "north_irrigated": "high",
+        "east_semi_arid": "high",
+        "central_south": "high"
+      },
+      "storable": true,
+      "notes": "Dairy cooperative outlets (e.g. Saras), private brands"
+    },
+    {
+      "id": "mineral_mixture",
+      "months_available": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "level_by_region": {
+        "western_arid": "medium",
+        "north_irrigated": "high",
+        "east_semi_arid": "high",
+        "central_south": "high"
+      },
+      "storable": true,
+      "notes": "Cooperative and vet outlets"
+    },
+    {
+      "id": "salt",
+      "months_available": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "level_by_region": {
+        "western_arid": "high",
+        "north_irrigated": "high",
+        "east_semi_arid": "high",
+        "central_south": "high"
+      },
+      "storable": true,
+      "notes": ""
+    }
+  ]
+}

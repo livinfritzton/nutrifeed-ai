@@ -8,3 +8,26 @@ build/
 
 .pytest_cache/
 *.pyc
+
+# Development backups and unused prototypes
+backend-before-v02/
+*.upload-backup
+*.before-*.txt
+*backup*.txt
+reference-v02/gemini_feed_prompt.txt
+reference-v02/scan_feed_endpoint.py
+
+# Secrets and dependencies
+.env
+.env.*
+!.env.example
+.venv/
+node_modules/
+__pycache__/
+.cache/
+*.safetensors
+*.bin
+*.onnx
+*.pt
+*.pth
+
